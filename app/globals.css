@@ -15,6 +15,19 @@
   --font-archivo: "Archivo", sans-serif;
   --font-instrument-serif: "Instrument Serif", serif;
   --font-lacquer: "Lacquer", sans-serif;
+
+  /* Portfolio media strip. A CSS animation (not JS) so the browser can
+     run it on the compositor, smooth even on low-end machines. */
+  --animate-marquee: lv-marquee var(--marquee-duration, 30s) linear infinite;
+
+  @keyframes lv-marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
 }
 
 @custom-variant notebook {

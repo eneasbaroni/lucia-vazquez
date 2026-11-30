@@ -1,8 +1,10 @@
 "use client";
 
 import type { PortfolioItem } from "@/lib/types";
+import { useStackCardVisible } from "@/lib/useStackCardVisible";
 import { motion, useTransform, type MotionValue } from "motion/react";
-import { PortfolioMedia } from "../PortfolioMedia/PortfolioMedia";
+import { MediaMarquee } from "../MediaMarquee/MediaMarquee";
+import { ProjectInfo } from "../ProjectInfo/ProjectInfo";
 
 type PortfolioCardProps = {
     project: PortfolioItem;
@@ -17,6 +19,7 @@ const SECTION_VH = 100;
 const HOLD_VH = 35;
 const CARD_UNIT_VH = SECTION_VH + HOLD_VH;
 
+/** Featured project: a big stacked (sticky) card. Desktop only. */
 export function PortfolioCard({
     project,
     index,
@@ -56,36 +59,47 @@ export function PortfolioCard({
         [start, coverPoint],
         [1, MIN_CARD_SCALE],
     );
+    const isVisible = useStackCardVisible(scrollYProgress, {
+        index,
+        total,
+        sectionVh: SECTION_VH,
+        cardUnitVh: CARD_UNIT_VH,
+    });
+
     return (
         <>
             <section
                 style={{ zIndex: index + 1 }}
                 className="sticky top-0 h-dvh w-full bg-linear-to-b from-transparent from-50% to-lv-cream to-50% text-black"
             >
-                <div
-                    className="flex h-full w-full flex-col items-start justify-center gap-6 px-10 py-14 pl-[29%]"
-                >
+                {/* Anchored to the top, not centered: descriptions differ in
+                    length, and a centered block would put each white frame
+                    at a different height — the taller card underneath would
+                    peek out above the next one through the transparent top
+                    half. Fixed top = every frame exactly covers the last;
+                    the text grows down over the opaque cream half. */}
+                <div className="flex h-full w-full flex-col items-start justify-start gap-6 px-10 pt-[12dvh] pb-12 pl-[29%]">
                     <motion.div
-                        className="flex w-full origin-center items-center justify-center overflow-hidden rounded-xl bg-white p-10 will-change-transform"
+                        className="flex w-full origin-center items-center justify-center overflow-hidden rounded-xl bg-white p-8 will-change-transform"
                         style={{ scale: cardScale }}
                     >
+                        {/* 16:9, but never taller than half the screen, so
+                            the text below always fits on short laptops.
+                            The strip adapts to whatever height results. */}
                         <motion.div
-                            className="relative aspect-[16/9] w-full origin-center will-change-transform"
+                            className="relative aspect-video max-h-[50dvh] w-full origin-center will-change-transform"
                             style={{ scale: imageScale }}
                         >
-                            <PortfolioMedia project={project} sizes="100vw" />
+                            <MediaMarquee
+                                media={project.media}
+                                alt={project.client}
+                                sizes="25vw"
+                                paused={!isVisible}
+                            />
                         </motion.div>
                     </motion.div>
 
-                    <div className="flex w-full items-center gap-4 border-b border-black/30">
-                        <span className="font-archivo pb-1 text-sm font-black tracking-normal uppercase font-stretch-80%">
-                            {project.client}
-                        </span>
-
-                        <span className="font-instrument-serif pb-1 text-base text-black/70">
-                            {project.title}
-                        </span>
-                    </div>
+                    <ProjectInfo project={project} />
                 </div>
             </section>
 

@@ -6,10 +6,12 @@ import { PortfolioList } from "./components";
 
 const portfolio = portfolioData as PortfolioItem[];
 
+const DESCRIPTION =
+    "Identidad visual, dirección de arte, diseño gráfico y contenido para artistas como Soui Uno, Q'Lokura, Serú Girán y Caballeros de la Quema.";
+
 export const metadata: Metadata = {
     title: "Portfolio",
-    description:
-        "Dirección creativa, producción audiovisual y producción integral de eventos, junto a artistas y proyectos como Q'Lokura, Serú Girán, Soui Uno y Caballeros de la Quema.",
+    description: DESCRIPTION,
 };
 
 type PortfolioProps = {
@@ -20,7 +22,7 @@ export default async function Portfolio({ searchParams }: PortfolioProps) {
     const { categoria } = await searchParams;
 
     const filteredPortfolio = categoria
-        ? portfolio.filter((project) => project.category === categoria)
+        ? portfolio.filter((project) => project.categories.includes(categoria))
         : portfolio;
 
     return (
@@ -39,7 +41,7 @@ export default async function Portfolio({ searchParams }: PortfolioProps) {
                         lio
                     </>
                 }
-                description="Dirección creativa, producción audiovisual y producción integral de eventos, junto a artistas y proyectos como Q'Lokura, Serú Girán, Soui Uno y Caballeros de la Quema."
+                description={DESCRIPTION}
             />
 
             <PortfolioList projects={filteredPortfolio} />

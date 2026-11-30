@@ -1,125 +1,747 @@
 [
     {
-        "slug": "qlokura-tecnopolis",
-        "title": "Q'Lokura — Tecnópolis",
-        "category": "diseno-grafico",
-        "client": "Q'Lokura",
-        "shortDescription": "Concepto, diseño y desarrollo visual y creativo para el show en Tecnópolis.",
-        "fullDescription": "Concepto, diseño y desarrollo visual y creativo para Q'Lokura en Tecnópolis: piezas gráficas, pantallas de show y guion del anuncio del evento.",
-        "media": "image",
-        "images": ["/images/portfolio/portfolio_01.jpg"]
-    },
-      {
-        "slug": "seru-giran-gira-2026",
-        "title": "Serú Girán — Gira 2026",
-        "category": "edicion-audiovisual",
-        "client": "Serú Girán",
-        "shortDescription": "Edición audiovisual y campañas de marketing para la gira 2026, con presentación en Movistar Arena.",
-        "fullDescription": "Edición audiovisual y campañas de marketing para la gira 2026 de Serú Girán, incluyendo su presentación en el Movistar Arena y gira nacional.",
-        "media": "video",
-        "images": ["/images/portfolio/portfolio_05.jpg"],
-        "videos": [
-            "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1787600413/portfolio_05_m3wr0w.mp4"
+        "slug": "soui-uno",
+        "heroImage": "/images/portfolio/soui-uno/NAIWMTXE35G5FL47EMIDHQXBXY.jpg",
+        "client": "Soui Uno",
+        "featured": true,
+        "accentIndices": [
+            1,
+            7
+        ],
+        "tagline": "Identidad Visual · Dirección de Arte · Ilustración",
+        "description": "Desarrollo integral del universo visual del álbum Nos Cruzas en el Pogo, creando la identidad visual del proyecto, ilustraciones originales, personajes para cada canción y visuales para pantallas LED utilizados durante el show y la comunicación del lanzamiento.",
+        "areas": [
+            "Identidad Visual",
+            "Dirección de Arte",
+            "Ilustración",
+            "Character Design",
+            "Visuales para Shows",
+            "Diseño Gráfico"
+        ],
+        "categories": [
+            "identidad-visual",
+            "direccion-de-arte",
+            "ilustracion",
+            "diseno-visual-eventos",
+            "diseno-grafico"
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787716/LV/soui-uno/9-nadie-sabe-de-mi.mp4",
+                "width": 1920,
+                "height": 1080
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/soui-uno/img-4147.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787713/LV/soui-uno/6-whos-that-bitch.mp4",
+                "width": 1920,
+                "height": 1080
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/soui-uno/1000123853.jpg",
+                "width": 1200,
+                "height": 1600
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787709/LV/soui-uno/14-solari.mp4",
+                "width": 1920,
+                "height": 1080
+            }
+        ],
+        "gallery": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787716/LV/soui-uno/9-nadie-sabe-de-mi.mp4",
+                "width": 1920,
+                "height": 1080
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/soui-uno/img-4147.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787713/LV/soui-uno/6-whos-that-bitch.mp4",
+                "width": 1920,
+                "height": 1080
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/soui-uno/1000123853.jpg",
+                "width": 1200,
+                "height": 1600
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787709/LV/soui-uno/14-solari.mp4",
+                "width": 1920,
+                "height": 1080
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787794/LV/soui-uno/img-6862.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/soui-uno/bratzpng.png",
+                "width": 1500,
+                "height": 2000,
+                "transparent": true
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787784/LV/soui-uno/img-6861.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/soui-uno/afa-png.png",
+                "width": 1500,
+                "height": 2000,
+                "transparent": true
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787772/LV/soui-uno/img-4169.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/soui-uno/terraza-png.png",
+                "width": 1334,
+                "height": 2000,
+                "transparent": true
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787748/LV/soui-uno/img-4164.mp4",
+                "width": 1080,
+                "height": 1920
+            }
         ]
     },
     {
-        "slug": "caballeros-de-la-quema-movistar-arena",
-        "title": "Caballeros de la Quema — Movistar Arena",
-        "category": "direccion-creativa",
-        "client": "Caballeros de la Quema",
-        "shortDescription": "Guion y dirección creativa para el primer show de la banda en Movistar Arena.",
-        "fullDescription": "Guion y dirección creativa para el primer show de Caballeros de la Quema en Movistar Arena, acompañando la puesta en escena y la coordinación del evento.",
-        "media": "image",
-        "images": ["/images/portfolio/portfolio_02.webp"]
+        "slug": "qlokura",
+        "heroImage": "/images/portfolio/qlokura/vrPStCBIx_2000x1500__1.jpg",
+        "client": "Q'Lokura",
+        "featured": true,
+        "accentIndices": [
+            3,
+            7
+        ],
+        "tagline": "Desarrollo Creativo · Arte · Diseño Gráfico · Producción de Shows",
+        "description": "Participé en el desarrollo creativo de El Baile Inolvidable – Tecnópolis, colaborando en la construcción de su identidad visual y la comunicación del evento. Formé parte del equipo creativo de los tres conciertos de Q'Lokura en Movistar Arena (2024–2025), desarrollando piezas gráficas, acompañando la producción integral y la cobertura de prensa. Además, participé en el desarrollo del universo visual de En Movimiento Tour, colaborando en la conceptualización estética y su implementación desde el lanzamiento de la gira en Movistar Arena 2026.",
+        "areas": [
+            "Desarrollo Creativo",
+            "Diseño Gráfico",
+            "Identidad Visual",
+            "Campañas de Comunicación",
+            "Producción de Shows",
+            "Producción de Contenido",
+            "Cobertura BTS de Prensa y Medios"
+        ],
+        "categories": [
+            "direccion-de-arte",
+            "diseno-grafico",
+            "identidad-visual",
+            "diseno-de-contenido",
+            "diseno-visual-eventos"
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787594/LV/qlokura/img-7548.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/qlokura/img-7820.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787555/LV/qlokura/img-4537.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/qlokura/img-7376.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787432/LV/qlokura/img-4364.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/qlokura/img-6441.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787657/LV/qlokura/copy-adeb0e2c-1b80-4bbd-936e-5e8202a9d6c1.mp4",
+                "width": 1080,
+                "height": 1920
+            }
+        ],
+        "gallery": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787594/LV/qlokura/img-7548.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/qlokura/img-7820.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787555/LV/qlokura/img-4537.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/qlokura/img-7376.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787432/LV/qlokura/img-4364.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/qlokura/img-6441.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787657/LV/qlokura/copy-adeb0e2c-1b80-4bbd-936e-5e8202a9d6c1.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787616/LV/qlokura/img-7552.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787502/LV/qlokura/img-4464.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787544/LV/qlokura/img-4497.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787650/LV/qlokura/copy-3eaf34ed-c124-4b89-b29e-419a8ed0326e.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787626/LV/qlokura/copy-33cd89ee-25a8-495e-9e5d-b18d23e376c9.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787385/LV/qlokura/1080x1920-1.mp4",
+                "width": 1080,
+                "height": 1920
+            }
+        ]
+    },
+    {
+        "slug": "seru-giran",
+        "client": "Serú Girán",
+        "featured": true,
+        "tagline": "Branding · Diseño Gráfico · Comunicación Visual",
+        "description": "Participé en el desarrollo del sistema gráfico para Serú Girán por Lebón y Aznar (2026), diseñando piezas de comunicación para medios digitales e impresos, adaptaciones multiformato y material promocional para la gira y los conciertos en Movistar Arena.",
+        "areas": [
+            "Branding",
+            "Identidad Visual",
+            "Diseño Gráfico",
+            "Campaña Visual",
+            "Adaptaciones Gráficas"
+        ],
+        "categories": [
+            "identidad-visual",
+            "diseno-grafico"
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787666/LV/seru-giran/0303seru-fnl-908.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/seru-giran/editable-nva-fecha-recuperado-ai36985-05.jpg",
+                "width": 1600,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787706/LV/seru-giran/movistar-agotados.mp4",
+                "width": 1080,
+                "height": 1920
+            }
+        ]
+    },
+    {
+        "slug": "actc",
+        "client": "ACTC",
+        "featured": true,
+        "tagline": "Diseño Gráfico · Contenido Audiovisual · Producción de Eventos",
+        "description": "Participé en el desarrollo creativo y la producción de la fecha del Turismo Carretera en el Autódromo Oscar y Juan Gálvez (2025), realizando el diseño de piezas gráficas para la comunicación del evento, incluyendo cartelería y material promocional. Además, estuve a cargo de la producción y edición de contenido audiovisual para las etapas de expectativa, cobertura y postevento, colaborando con el equipo de comunicación y participando en la coordinación general de la producción.",
+        "areas": [
+            "Diseño Gráfico",
+            "Diseño de Cartelería",
+            "Piezas para Comunicación",
+            "Edición de Video",
+            "Producción de Contenido Audiovisual",
+            "Cobertura de Eventos",
+            "Comunicación para Redes Sociales",
+            "Producción General"
+        ],
+        "categories": [
+            "diseno-grafico",
+            "diseno-de-contenido",
+            "diseno-visual-eventos"
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795786765/LV/actc/capsula-2-actc-sabado-23.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/actc/img-7048.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795786738/LV/actc/capsula-1-actc-sabado-23.mp4",
+                "width": 1080,
+                "height": 1920
+            }
+        ]
     },
     {
         "slug": "g-sony",
-        "title": "G-Sony",
-        "category": "direccion-creativa",
         "client": "G-Sony",
-        "shortDescription": "Estilismo y asistencia creativa en set de filmación.",
-        "fullDescription": "Estilismo y asistencia creativa para G-Sony durante set de filmación, 2025.",
-        "media": "video",
-        "images": ["/images/services/service_01.jpg"],
-        "videos": [
-            "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1787600414/portfolio_03_ki0pb2.mp4"
+        "featured": true,
+        "tagline": "Dirección de Arte · Estilismo · Diseño Gráfico",
+        "description": "Colaboré en la dirección de arte del videoclip, participando en el desarrollo de la propuesta estética y realizando el estilismo del artista. Además, produje y edité contenido Behind the Scenes (BTS) para la campaña de lanzamiento, pre-save, pre-escucha y comunicación en redes sociales.",
+        "areas": [
+            "Asistencia en Dirección de Arte",
+            "Estilismo",
+            "Producción de Contenido Audiovisual",
+            "Filmación BTS",
+            "Edición de Video",
+            "Contenido para Redes Sociales",
+            "Campaña de Lanzamiento"
+        ],
+        "categories": [
+            "direccion-de-arte",
+            "diseno-de-contenido"
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787035/LV/g-sony/img-9639.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/g-sony/img-9582.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795786943/LV/g-sony/img-9463.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/g-sony/img-9480.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795786995/LV/g-sony/img-9513.mp4",
+                "width": 1080,
+                "height": 1920
+            }
         ]
     },
     {
-        "slug": "soui-uno-nos-cruzas-en-el-pogo",
-        "title": "Soui Uno — Nos Cruzas en el Pogo",
-        "category": "diseno-grafico",
-        "client": "Soui Uno",
-        "shortDescription": "Desarrollo integral de visuales e identidad visual para el álbum, con un universo de personajes propio para cada canción.",
-        "fullDescription": "Desarrollo integral de visuales e identidad visual para el álbum 'Nos Cruzas en el Pogo' de Soui Uno, creando el universo visual y el diseño de personajes de cada canción, acompañando la construcción estética y narrativa del proyecto artístico.",
-        "media": "video",
-        "images": ["/images/portfolio/portfolio_04.jpg"],
-        "videos": [
-            "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1794682237/soui_f11a77.mp4"
+        "slug": "caballeros-de-la-quema",
+        "client": "Caballeros de la Quema",
+        "featured": true,
+        "tagline": "Arte · Diseño Visual · Producción",
+        "description": "Participé en el desarrollo visual del primer Movistar Arena de Caballeros de la Quema, creando la identidad visual del espectáculo y el sistema gráfico aplicado a pantallas LED, piezas promocionales y soportes del evento. Además, formé parte de la producción integral del show y acompañé el lanzamiento del álbum Fiesta de Zombis, desarrollando contenido digital y la comunicación visual de la gira nacional.",
+        "areas": [
+            "Desarrollo Creativo",
+            "Diseño Gráfico",
+            "Identidad Visual",
+            "Diseño para Shows y Giras",
+            "Visuales para Pantallas LED",
+            "Campañas de Lanzamiento",
+            "Contenido para Redes Sociales",
+            "Producción Integral de Eventos"
+        ],
+        "categories": [
+            "direccion-de-arte",
+            "diseno-grafico",
+            "identidad-visual",
+            "diseno-visual-eventos",
+            "diseno-de-contenido"
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795786859/LV/caballeros-de-la-quema/copy-e2f6bec7-40a0-426d-a2a2-13c8a6290666.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/caballeros-de-la-quema/img-7044.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795786813/LV/caballeros-de-la-quema/img-5452.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/caballeros-de-la-quema/img-5448.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/caballeros-de-la-quema/img-4801.jpg",
+                "width": 1500,
+                "height": 2000
+            }
         ]
     },
     {
-        "slug": "qlokura-en-movimiento-tour",
-        "title": "Q'Lokura — En Movimiento Tour",
-        "category": "edicion-audiovisual",
-        "client": "Q'Lokura",
-        "shortDescription": "Desarrollo y campaña creativa para la gira En Movimiento Tour, Movistar Arena (marzo 2026).",
-        "fullDescription": "Desarrollo y campaña creativa para 'En Movimiento Tour' de Q'Lokura, con presentación en Movistar Arena en marzo de 2026.",
-        "media": "image",
-        "images": ["/images/portfolio/portfolio_06.jpg"]
-    },
-    {
-        "slug": "david-lebon-esencia-lebon",
-        "title": "David Lebón — Esencia Lebón",
-        "category": "edicion-audiovisual",
-        "client": "David Lebón",
-        "shortDescription": "Campaña creativa para la presentación en La Trastienda (febrero 2026).",
-        "fullDescription": "Campaña creativa para 'Esencia Lebón' de David Lebón, presentado en La Trastienda en febrero de 2026.",
-        "media": "image",
-        "images": ["/images/portfolio/portfolio_07.webp"]
-    },
-    {
-        "slug": "produccion-integral-eventos-masivos",
-        "title": "Producción integral de eventos masivos",
-        "category": "produccion-integral",
-        "client": "Movistar Arena, Teatro Gran Rex, Tecnópolis",
-        "shortDescription": "Coordinación operativa, logística y producción integral junto a Soui Uno, Rip Dillom, Myke Towers, Q'Lokura, Los Herrera, Coti, Valentino Merlo, Patricia Sosa y Palito Ortega.",
-        "fullDescription": "Producción integral de eventos y shows en espacios como Movistar Arena, Teatro Gran Rex, Plaza de la Música (Córdoba), Tecnópolis y Microestadio Tecnópolis, trabajando junto a artistas como Soui Uno, Rip Dillom, Myke Towers, Q'Lokura, Los Herrera, Coti, Valentino Merlo, Patricia Sosa y Palito Ortega.",
-        "media": "image",
-        "images": ["/images/portfolio/portfolio_08.jpg"]
-    },
-    {
-        "slug": "coordinacion-asistencia-artistas",
-        "title": "Coordinación y asistencia integral para artistas",
-        "category": "coordinacion-artistas",
-        "client": "La Mona Jiménez, Pimpinela, ACTC",
-        "shortDescription": "Logística, hospitality y acompañamiento integral junto a La Mona Jiménez, Pimpinela y el proyecto ACTC.",
-        "fullDescription": "Coordinación y acompañamiento integral de artistas y proyectos: logística, asistencia operativa, hospitality y organización de espacios, junto a artistas como La Mona Jiménez, Pimpinela y el proyecto ACTC, con cobertura en medios como Urbana Play, Vorterix y Un Poco de Ruido.",
-        "media": "image",
-        "images": ["/images/portfolio/portfolio_09.jpg"]
-    },
-    {
-        "slug": "myke-towers-tecnopolis",
-        "title": "Myke Towers — Tecnópolis",
-        "category": "hospitalidad",
-        "client": "Myke Towers",
-        "shortDescription": "Coordinación de hospitality y asistencia integral para el show en Tecnópolis (abril 2026).",
-        "fullDescription": "Coordinación de hospitality y asistencia integral para Myke Towers en Tecnópolis (abril 2026), incluyendo gestión de rider, preparación de camarines, logística y acompañamiento operativo durante el evento.",
-        "media": "image",
-        "images": [
-            "/images/services/hospitalidad/mike.png"
-        ]
-    },
-    {
-        "slug": "ricardo-arjona-camarines",
-        "title": "Ricardo Arjona — Camarines",
-        "category": "hospitalidad",
+        "slug": "ricardo-arjona",
         "client": "Ricardo Arjona",
-        "shortDescription": "Ambientación, mobiliario y preparación integral de camarines.",
-        "fullDescription": "Ambientación, coordinación de mobiliario y preparación integral de camarines para Ricardo Arjona, desarrollando espacios funcionales y alineados a las necesidades del artista.",
-        "media": "image",
-        "images": [
-            "/images/services/hospitalidad/ricardo.png"
+        "featured": false,
+        "tagline": "Hospitality · Producción",
+        "description": "Participé en la residencia Lo que el Seco no Dijo Tour en Movistar Arena Buenos Aires, colaborando en la ambientación y montaje de camarines, diseño de espacios de hospitality y asistencia operativa durante las 20 funciones de la gira.",
+        "areas": [],
+        "categories": [
+            "hospitality"
+        ],
+        "media": [
+            {
+                "type": "image",
+                "src": "/images/portfolio/ricardo-arjona/img-0898.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/ricardo-arjona/img-0901.jpg",
+                "width": 1125,
+                "height": 2000
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/ricardo-arjona/img-0734.jpg",
+                "width": 1125,
+                "height": 2000
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/ricardo-arjona/img-0501.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/ricardo-arjona/img-0492.jpg",
+                "width": 1500,
+                "height": 2000
+            }
+        ]
+    },
+    {
+        "slug": "myke-towers",
+        "client": "Myke Towers",
+        "featured": false,
+        "tagline": "Hospitality · Producción",
+        "description": "Participé en la producción general del show de Myke Towers en Tecnópolis (abril de 2026), desempeñándome en la coordinación del área de hospitality, preparación de camarines y asistencia operativa para el desarrollo del evento.",
+        "areas": [],
+        "categories": [
+            "hospitality"
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787263/LV/myke-towers/img-9406.mp4",
+                "width": 1080,
+                "height": 1920
+            }
+        ]
+    },
+    {
+        "slug": "patricia-sosa",
+        "client": "Patricia Sosa",
+        "featured": false,
+        "tagline": "Comunicación Digital · Contenido Audiovisual",
+        "description": "Desarrollé la comunicación digital de la Gira Alquimia, creando contenido para redes sociales, edición de reels y piezas audiovisuales para la difusión de la gira a nivel nacional. Además, realicé la cobertura Behind the Scenes (BTS) de acciones de prensa y presentaciones en CABA, acompañando a la artista en entrevistas y medios como Otro Día Perdido con Mario Pergolini.",
+        "areas": [
+            "Comunicación Digital",
+            "Estrategia de Contenidos",
+            "Edición de Reels",
+            "Producción de Contenido BTS",
+            "Cobertura de Prensa",
+            "Contenido para Redes Sociales"
+        ],
+        "categories": [
+            "diseno-de-contenido"
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787347/LV/patricia-sosa/img-0220.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/patricia-sosa/9-16-1.jpg",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787341/LV/patricia-sosa/28.mp4",
+                "width": 1086,
+                "height": 1920
+            }
+        ]
+    },
+    {
+        "slug": "palito-ortega",
+        "client": "Palito Ortega",
+        "featured": false,
+        "tagline": "Comunicación Digital · Diseño Gráfico · Contenido Audiovisual",
+        "description": "Desarrollé la comunicación visual del lanzamiento de Muchacho que Vas Cantando, creando piezas gráficas para difusión, flyers y adaptaciones para múltiples formatos. Además, participé en la edición de contenido audiovisual y de entrevistas, generando material para la comunicación digital y redes sociales.",
+        "areas": [
+            "Diseño Gráfico",
+            "Comunicación Digital",
+            "Campañas de Lanzamiento",
+            "Adaptación de Piezas Gráficas",
+            "Edición Audiovisual",
+            "Contenido para Redes Sociales"
+        ],
+        "categories": [
+            "diseno-grafico",
+            "diseno-de-contenido"
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787326/LV/palito-ortega/palito-1080x1920.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787320/LV/palito-ortega/3-4-palito-brdwy.mp4",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787308/LV/palito-ortega/3-4-entrevista-palito.mp4",
+                "width": 1440,
+                "height": 1920
+            }
+        ]
+    },
+    {
+        "slug": "alejandro-lerner",
+        "client": "Alejandro Lerner",
+        "featured": false,
+        "tagline": "Comunicación Visual · Diseño Gráfico · Contenido Audiovisual",
+        "description": "Participé en la comunicación visual de la gira La Banda Sonora de Tu Vida, diseñando piezas gráficas, contenido audiovisual y material digital para la difusión de la gira en distintos escenarios del país.",
+        "areas": [
+            "Diseño Gráfico",
+            "Comunicación Visual",
+            "Campañas de Lanzamiento",
+            "Adaptaciones Gráficas",
+            "Edición de Video",
+            "Contenido para Redes Sociales"
+        ],
+        "categories": [
+            "diseno-grafico",
+            "diseno-de-contenido"
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787090/LV/lerner/lerner-9-16.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/alejandro-lerner/img-5164.jpg",
+                "width": 1080,
+                "height": 1350
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787057/LV/lerner/id-gran-rex.mp4",
+                "width": 1080,
+                "height": 1920
+            }
+        ]
+    },
+    {
+        "slug": "david-lebon",
+        "client": "David Lebón",
+        "featured": false,
+        "tagline": "Comunicación Visual · Diseño Gráfico · Contenido Audiovisual",
+        "description": "Colaboré en la comunicación de Esencia Lebón, creando el sistema gráfico para la difusión de la gira, adaptaciones visuales y contenido audiovisual para plataformas digitales.",
+        "areas": [
+            "Diseño Gráfico",
+            "Comunicación Visual",
+            "Campañas de Comunicación",
+            "Adaptaciones Gráficas",
+            "Edición Audiovisual",
+            "Contenido para Redes Sociales"
+        ],
+        "categories": [
+            "diseno-grafico",
+            "diseno-de-contenido"
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795786903/LV/david-lebon/saludos-gira/lebon-gira-1080x1350.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/david-lebon/artboard-3-copy-54-copia.jpg",
+                "width": 1081,
+                "height": 1921
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795786866/LV/david-lebon/img-7297.mp4",
+                "width": 1080,
+                "height": 1920
+            }
+        ]
+    },
+    {
+        "slug": "los-herrera",
+        "client": "Los Herrera",
+        "featured": false,
+        "tagline": "Comunicación Visual · Diseño Gráfico · Contenido Audiovisual",
+        "description": "Realicé el desarrollo gráfico y la comunicación digital del concierto en el Teatro Ópera, produciendo piezas promocionales, contenido BTS y material audiovisual para prensa y redes sociales.",
+        "areas": [
+            "Diseño Gráfico",
+            "Comunicación Visual",
+            "Flyers",
+            "Producción de Contenido BTS",
+            "Cobertura de Prensa",
+            "Edición de Video",
+            "Contenido para Redes Sociales"
+        ],
+        "categories": [
+            "diseno-grafico",
+            "diseno-de-contenido"
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787179/LV/los-herrera/martes-8-7.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/los-herrera/diseno-sin-titulo.jpg",
+                "width": 1125,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787161/LV/los-herrera/img-6358.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787146/LV/los-herrera/img-6339.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787095/LV/los-herrera/img-6325.mp4",
+                "width": 1080,
+                "height": 1920
+            }
         ]
     }
 ]

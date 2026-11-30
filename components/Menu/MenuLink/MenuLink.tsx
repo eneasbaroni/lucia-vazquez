@@ -6,12 +6,15 @@ import { useState } from "react";
 import { CURTAIN_EASE } from "../constants";
 
 const MotionLink = motion.create(Link);
+const MotionAnchor = motion.a;
 
 type MenuLinkProps = {
     href: string;
     label: string;
     index: number;
     accentIndices?: number[];
+    /** File name to save as: renders a plain download link. */
+    download?: string;
     onClick?: () => void;
 };
 
@@ -35,14 +38,18 @@ export function MenuLink({
     label,
     index,
     accentIndices = [],
+    download,
     onClick,
 }: MenuLinkProps) {
     const [hasEntered, setHasEntered] = useState(false);
+    // A file download must skip client-side routing.
+    const Anchor = download ? MotionAnchor : MotionLink;
 
     return (
         <div className="mobile:flex mobile:w-full mobile:items-center mobile:border-b mobile:border-white/40 mobile:pt-0 mobile:pb-3">
-            <MotionLink
+            <Anchor
                 href={href}
+                download={download}
                 onClick={onClick}
                 className="font-archivo block h-[1em] overflow-hidden text-lg leading-none font-stretch-90% text-white uppercase"
             >
@@ -77,7 +84,7 @@ export function MenuLink({
                         {label}
                     </span>
                 </motion.span>
-            </MotionLink>
+            </Anchor>
         </div>
     );
 }

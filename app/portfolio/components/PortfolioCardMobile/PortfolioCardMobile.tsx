@@ -1,28 +1,24 @@
 import type { PortfolioItem } from "@/lib/types";
-import { PortfolioMedia } from "../PortfolioMedia/PortfolioMedia";
+import { MediaMarquee } from "../MediaMarquee/MediaMarquee";
+import { ProjectInfo } from "../ProjectInfo/ProjectInfo";
 
 type PortfolioCardMobileProps = {
     project: PortfolioItem;
 };
 
+/** Featured project on mobile: no stacking, just the strip and the text. */
 export function PortfolioCardMobile({ project }: PortfolioCardMobileProps) {
     return (
-        <div
-            className="flex w-full flex-col gap-3 px-5 pb-8"
-        >
-            <div className="relative aspect-video w-full overflow-hidden rounded-md">
-                <PortfolioMedia project={project} sizes="100vw" />
+        <div className="flex w-full flex-col gap-3 px-5 pb-10">
+            <div className="relative aspect-4/3 w-full overflow-hidden rounded-md">
+                <MediaMarquee
+                    media={project.media}
+                    alt={project.client}
+                    sizes="50vw"
+                />
             </div>
 
-            <div className="flex w-full items-end gap-3  border-black/30 pb-0 text-black">
-                <span className="font-archivo text-base font-black tracking-normal uppercase font-stretch-70% border-b-2 pb-0.5 border-black/90">
-                    {project.client}
-                </span>
-
-                <span className="font-instrument-serif w-full border-b border-black/40 pb-1 text-sm text-black/60">
-                    {project.title}
-                </span>
-            </div>
+            <ProjectInfo project={project} />
         </div>
     );
 }

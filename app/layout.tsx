@@ -29,20 +29,21 @@ const lacquer = Lacquer({
 });
 
 const SITE_NAME = "Lucía Vázquez";
+const SITE_TITLE = "Lucía Vázquez — Diseñadora Gráfica · Directora de Arte · Artista Visual";
 const SITE_DESCRIPTION =
-    "Diseño gráfico, dirección de arte y producción audiovisual: desarrollo creativo, comunicación visual y gestión integral de proyectos artísticos.";
+    "Diseño identidades visuales, branding, dirección de arte y comunicación visual para la industria musical, el entretenimiento y proyectos culturales.";
 // Update if/when a custom domain replaces this Vercel URL.
 const SITE_URL = "https://lucia-vazquez.vercel.app";
 
 export const metadata: Metadata = {
     metadataBase: new URL(SITE_URL),
     title: {
-        default: SITE_NAME,
+        default: SITE_TITLE,
         template: `%s | ${SITE_NAME}`,
     },
     description: SITE_DESCRIPTION,
     openGraph: {
-        title: SITE_NAME,
+        title: SITE_TITLE,
         description: SITE_DESCRIPTION,
         url: SITE_URL,
         siteName: SITE_NAME,
@@ -51,7 +52,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: SITE_NAME,
+        title: SITE_TITLE,
         description: SITE_DESCRIPTION,
     },
 };

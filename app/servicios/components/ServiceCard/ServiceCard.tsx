@@ -1,10 +1,9 @@
 "use client";
 
-import { AccentedText } from "@/components";
+import { AccentedText, MediaRotator, RollingLink } from "@/components";
 import type { Service } from "@/lib/types";
+import { useStackCardVisible } from "@/lib/useStackCardVisible";
 import { motion, useTransform, type MotionValue } from "motion/react";
-import Link from "next/link";
-import { ServiceMediaRotator } from "../ServiceMediaRotator/ServiceMediaRotator";
 
 type ServiceCardProps = {
     service: Service;
@@ -43,6 +42,12 @@ export function ServiceCard({
         [1, MIN_SCALE],
     );
     const imageScale = useTransform(windowScale, (value) => 1 / value);
+    const isVisible = useStackCardVisible(scrollYProgress, {
+        index,
+        total,
+        sectionVh: SECTION_VH,
+        cardUnitVh: CARD_UNIT_VH,
+    });
 
     return (
         <>
@@ -56,39 +61,43 @@ export function ServiceCard({
                     Servicio / {String(index + 1).padStart(2, "0")}
                 </span>
 
-                <div className="flex flex-1 flex-col justify-between py-4 mobile:order-3 mobile:justify-start mobile:gap-2 mobile:py-0">
-                    <h2 className="font-archivo ![font-stretch:80%] max-w-xl text-[clamp(1.75rem,3.5vw,3.25rem)] leading-[0.95] tracking-tight uppercase mobile:text-[1.5rem]">
-                        <AccentedText
-                            text={service.title}
-                            accentIndices={service.accentIndices}
-                        />
-                    </h2>
+                <div className="flex flex-1 flex-col justify-between py-4 mobile:order-3 mobile:justify-start mobile:gap-4 mobile:py-0">
+                    <div className="flex flex-col gap-6 mobile:gap-2">
+                        <h2 className="font-archivo ![font-stretch:80%] max-w-2xl text-[clamp(2.25rem,5vw,4.5rem)] leading-[0.9] tracking-tight uppercase mobile:text-[1.75rem]">
+                            <AccentedText
+                                text={service.label}
+                                accentIndices={service.accentIndices}
+                            />
+                        </h2>
 
-                    <div className="flex flex-col mobile:mt-4 gap-4 mobile:flex-1">
-                        <Link
-                            href={`/portfolio?categoria=${service.slug}`}
-                            className={`font-archivo block h-[1em] overflow-hidden text-base font-black [font-stretch:70%] tracking-0 ${
-                                isDark ? "text-white" : "text-black"
+                        <p
+                            className={`max-w-md text-base font-light mobile:text-sm ${
+                                isDark ? "text-white/70" : "text-black/60"
                             }`}
                         >
-                            <motion.span
-                                className="flex flex-col "
-                                whileHover={{
-                                    y: "-50%",
-                                    transition: {
-                                        duration: 0.3,
-                                        ease: "easeInOut",
-                                    },
-                                }}
-                            >
-                                <span className="block h-[1em] overflow-hidden leading-none">
-                                    Ver Portfolio
-                                </span>
-                                <span className="block h-[1em] overflow-hidden leading-none">
-                                    Ver Portfolio
-                                </span>
-                            </motion.span>
-                        </Link>
+                            {service.description}
+                        </p>
+                    </div>
+
+                    <div className="flex flex-col gap-5 mobile:mt-auto mobile:gap-3">
+                        <h3 className="font-instrument-serif text-sm tracking-widest uppercase opacity-60 mobile:hidden">
+                            Incluye
+                        </h3>
+
+                        <ul className="grid max-w-2xl grid-cols-2 gap-x-10 gap-y-3 mobile:flex mobile:flex-wrap mobile:gap-x-3 mobile:gap-y-1.5">
+                            {service.includes.map((item) => (
+                                <li
+                                    key={item}
+                                    className="flex items-center gap-3 text-sm font-light mobile:gap-1.5 mobile:text-xs"
+                                >
+                                    <span
+                                        aria-hidden="true"
+                                        className="block h-4 w-2.5 shrink-0 bg-current mask-[url(/images/isotipo.svg)] mask-contain mask-center mask-no-repeat mobile:h-3 mobile:w-2"
+                                    />
+                                    {item}
+                                </li>
+                            ))}
+                        </ul>
 
                         <div
                             className={`border-t ${
@@ -96,19 +105,16 @@ export function ServiceCard({
                             }`}
                         />
 
-                        <p
-                            className={`max-w-md self-end text-right text-sm font-light mobile:font-archivo mobile:font-bold mobile:mt-auto mobile:self-start mobile:text-left ${
-                                isDark
-                                    ? "text-white/70 mobile:text-white"
-                                    : "text-black/60 mobile:text-black"
-                            }`}
+                        <RollingLink
+                            href={`/portfolio?categoria=${service.slug}`}
+                            className="text-base"
                         >
-                            {service.fullDescription}
-                        </p>
+                            Ver Portfolio
+                        </RollingLink>
                     </div>
                 </div>
 
-                <div className="relative h-full w-[42%] shrink-0 mobile:order-1 mobile:h-44 mobile:w-full">
+                <div className="relative h-full w-[42%] shrink-0 mobile:order-1 mobile:h-[34dvh] mobile:w-full">
                     <motion.div
                         className="absolute inset-0 overflow-hidden rounded-2xl"
                         style={{ scale: windowScale }}
@@ -117,9 +123,13 @@ export function ServiceCard({
                             className="absolute inset-0"
                             style={{ scale: imageScale }}
                         >
-                            <ServiceMediaRotator
+                            <MediaRotator
                                 media={service.media}
-                                alt={service.title}
+                                alt={service.label}
+                                sizes="(max-width: 767px) 100vw, 42vw"
+                                downscale={false}
+                                showLabels
+                                paused={!isVisible}
                             />
                         </motion.div>
                     </motion.div>

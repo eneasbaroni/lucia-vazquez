@@ -1,11 +1,23 @@
-export const LINKS: { label: string; href: string; accentIndices: number[] }[] =
-    [
-        { label: "Inicio", href: "/", accentIndices: [2, 5] },
-        { label: "Servicios", href: "/servicios", accentIndices: [1, 7] },
-        { label: "Portfolio", href: "/portfolio", accentIndices: [1, 4] },
-        { label: "Sobre mí", href: "/sobre-mi", accentIndices: [1, 7] },
-        /*  { label: "Contacto", href: "/contacto", accentIndices: [2, 7] }, */
-    ];
+import { CV } from "@/lib/site";
+
+export const LINKS: {
+    label: string;
+    href: string;
+    accentIndices: number[];
+    /** File name to save as: makes it a download link. */
+    download?: string;
+}[] = [
+    { label: "Inicio", href: "/", accentIndices: [2, 5] },
+    { label: "Portfolio", href: "/portfolio", accentIndices: [1, 4] },
+    { label: "Servicios", href: "/servicios", accentIndices: [1, 7] },
+    { label: "Sobre mí", href: "/sobre-mi", accentIndices: [1, 7] },
+    {
+        label: "Descargar CV",
+        href: CV.href,
+        accentIndices: [1, 6],
+        download: CV.fileName,
+    },
+];
 
 export const STRIPES: {
     color: string;

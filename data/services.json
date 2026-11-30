@@ -2,85 +2,271 @@
     {
         "slug": "diseno-grafico",
         "label": "Diseño Gráfico",
-        "title": "Diseño gráfico, identidad y desarrollo visual",
-        "accentIndices": [1, 8, 13, 22, 27, 32, 42],
-        "shortDescription": "Diseño gráfico y comunicación visual: piezas, campañas y universos visuales completos.",
-        "fullDescription": "Diseño gráfico y comunicación (Photoshop, Illustrator, Canva, CapCut, Premiere, Procreate): flyers, campañas, piezas gráficas y contenido digital para proyectos como Q'Lokura en Tecnópolis y Los Herrera. Desarrollo integral de identidad visual, como el universo de personajes creado para el álbum 'Nos Cruzas en el Pogo' de Soui Uno.",
-        "media": [
-            { "type": "image", "src": "/images/services/diseno_grafico/qlokura.JPG", "label": "Q'Lokura" },
-            { "type": "video", "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1794682237/soui_f11a77.mp4", "label": "Soui Uno" },
-            { "type": "image", "src": "/images/services/diseno_grafico/herrera.jpg", "label": "Los Herrera" }
+        "accentIndices": [
+            3,
+            10
         ],
-        "relatedProjects": []
+        "description": "Desarrollo de piezas gráficas para campañas, comunicación visual, espectáculos y proyectos editoriales.",
+        "includes": [
+            "Diseño Editorial",
+            "Diseño Publicitario",
+            "Cartelería",
+            "Flyers",
+            "Merchandising",
+            "Material POP",
+            "Adaptaciones Gráficas",
+            "Diseño Digital"
+        ],
+        "media": [
+            {
+                "type": "image",
+                "src": "/images/portfolio/seru-giran/editable-nva-fecha-recuperado-ai36985-05.jpg",
+                "width": 1600,
+                "height": 2000,
+                "label": "Serú Girán"
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787326/LV/palito-ortega/palito-1080x1920.mp4",
+                "width": 1080,
+                "height": 1920,
+                "label": "Palito Ortega"
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/alejandro-lerner/img-5164.jpg",
+                "width": 1080,
+                "height": 1350,
+                "label": "Alejandro Lerner"
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/los-herrera/diseno-sin-titulo.jpg",
+                "width": 1125,
+                "height": 2000,
+                "label": "Los Herrera"
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/david-lebon/artboard-3-copy-54-copia.jpg",
+                "width": 1081,
+                "height": 1921,
+                "label": "David Lebón"
+            }
+        ]
     },
     {
-        "slug": "direccion-creativa",
-        "label": "Dirección Creativa",
-        "title": "Dirección creativa, estilismo y desarrollo artístico",
-        "accentIndices": [1, 7, 10, 12, 25, 30, 32, 39, 43],
-        "shortDescription": "Construcción de identidad visual, conceptos y propuestas creativas para artistas y proyectos.",
-        "fullDescription": "Construcción de conceptos, desarrollo estético, narrativa visual y propuestas creativas para artistas y marcas. Estilismo, ambientación y guion para Chino y Nico de Q'Lokura en Tecnópolis, guion y dirección creativa para el primer Movistar Arena de Caballeros de la Quema, y estilismo y asistencia en set para G-Sony.",
-        "media": [
-            { "type": "image", "src": "/images/services/direccion_creativa/qlokura.png", "label": "Q'Lokura" },
-            { "type": "video", "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1794682348/caballeros_mydvpe.mp4", "label": "Caballeros de la Quema" },
-            { "type": "video", "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1787600414/portfolio_03_ki0pb2.mp4", "label": "G-Sony" }
+        "slug": "direccion-de-arte",
+        "label": "Dirección de Arte",
+        "accentIndices": [
+            2,
+            14
         ],
-        "relatedProjects": []
+        "description": "Desarrollo de conceptos visuales y dirección estética para artistas, campañas y producciones audiovisuales.",
+        "includes": [
+            "Concepto Creativo",
+            "Dirección Estética",
+            "Moodboards",
+            "Styling",
+            "Supervisión Creativa"
+        ],
+        "media": [
+            {
+                "type": "image",
+                "src": "/images/portfolio/g-sony/img-9582.jpg",
+                "width": 1500,
+                "height": 2000,
+                "label": "G-Sony"
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787035/LV/g-sony/img-9639.mp4",
+                "width": 1080,
+                "height": 1920,
+                "label": "G-Sony"
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/soui-uno/img-4147.jpg",
+                "width": 1500,
+                "height": 2000,
+                "label": "Soui Uno"
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/g-sony/img-9480.jpg",
+                "width": 1500,
+                "height": 2000,
+                "label": "G-Sony"
+            }
+        ]
     },
     {
-        "slug": "produccion-integral",
-        "label": "Producción Integral",
-        "title": "Producción integral de eventos y shows",
-        "accentIndices": [2, 8, 17, 28, 34],
-        "shortDescription": "Coordinación operativa, logística y producción integral de espectáculos masivos.",
-        "fullDescription": "Producción integral de eventos y shows en espacios como Movistar Arena, Teatro Gran Rex, Plaza de la Música (Córdoba), Tecnópolis y Microestadio Tecnópolis, trabajando junto a artistas como Soui Uno, Rip Dillom, Myke Towers, Q'Lokura, Los Herrera, David Lebón, Coti, Valentino Merlo, Patricia Sosa y Palito Ortega.",
-        "media": [
-            { "type": "image", "src": "/images/services/produccion_integral/qlokura.jpg", "label": "Q'Lokura" },
-            { "type": "image", "src": "/images/services/produccion_integral/herrera.png", "label": "Los Herrera" },
-            { "type": "video", "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1794683054/lebon_plmq4n.mp4", "label": "David Lebón" },
-            { "type": "image", "src": "/images/services/produccion_integral/patricia.png", "label": "Patricia Sosa" },
-            { "type": "video", "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1794683051/palito_dzsoez.mp4", "label": "Palito Ortega" }
+        "slug": "identidad-visual",
+        "label": "Identidad Visual",
+        "accentIndices": [
+            2,
+            12
         ],
-        "relatedProjects": []
+        "description": "Creación de sistemas visuales para artistas, espectáculos y marcas.",
+        "includes": [
+            "Branding",
+            "Identidad Visual",
+            "Key Visual",
+            "Sistemas Gráficos",
+            "Adaptaciones Multiformato"
+        ],
+        "media": [
+            {
+                "type": "image",
+                "src": "/images/portfolio/qlokura/img-7376.jpg",
+                "width": 1500,
+                "height": 2000,
+                "label": "Q'Lokura"
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/caballeros-de-la-quema/img-7044.jpg",
+                "width": 1500,
+                "height": 2000,
+                "label": "Caballeros de la Quema"
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/soui-uno/1000123853.jpg",
+                "width": 1200,
+                "height": 1600,
+                "label": "Soui Uno"
+            }
+        ]
     },
     {
-        "slug": "edicion-audiovisual",
-        "label": "Edición Audiovisual",
-        "title": "Edición audiovisual y comunicación artística",
-        "accentIndices": [1, 9, 17, 23, 30, 37, 43],
-        "shortDescription": "Edición, campañas y contenido para giras, presentaciones y marcas.",
-        "fullDescription": "Edición audiovisual, campañas de marketing y contenido para giras y presentaciones, como la gira 2026 de Serú Girán, 'En Movimiento Tour' de Q'Lokura, El Baile Inolvidable en Tecnópolis, 'Esencia Lebón' de David Lebón y contenido digital para ACTC.",
-        "media": [
-            { "type": "video", "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1787600413/portfolio_05_m3wr0w.mp4", "label": "Serú Girán" },
-            { "type": "video", "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1794684709/baile_f9jfvf.mp4", "label": "El Baile Inolvidable" },
-            { "type": "video", "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1794683845/patricia_w98gss.mp4", "label": "Patricia Sosa" },
-            { "type": "video", "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1794684570/actc_04_rzybwt.mp4", "label": "ACTC" }
+        "slug": "diseno-de-contenido",
+        "label": "Diseño de Contenido",
+        "accentIndices": [
+            5,
+            14
         ],
-        "relatedProjects": []
+        "description": "Diseño y producción de contenido para plataformas digitales y campañas.",
+        "includes": [
+            "Redes Sociales",
+            "Reels",
+            "Stories",
+            "Motion Graphics",
+            "Edición de Video",
+            "Campañas Digitales"
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795786738/LV/actc/capsula-1-actc-sabado-23.mp4",
+                "width": 1080,
+                "height": 1920,
+                "label": "ACTC"
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795786903/LV/david-lebon/saludos-gira/lebon-gira-1080x1350.mp4",
+                "width": 1080,
+                "height": 1920,
+                "label": "David Lebón"
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787179/LV/los-herrera/martes-8-7.mp4",
+                "width": 1080,
+                "height": 1920,
+                "label": "Los Herrera"
+            }
+        ]
     },
     {
-        "slug": "coordinacion-artistas",
-        "label": "Coordinación de Artistas",
-        "title": "Coordinación y asistencia integral para artistas",
-        "accentIndices": [1, 10, 20, 30, 35, 40],
-        "shortDescription": "Acompañamiento operativo y logística para artistas durante eventos y producciones.",
-        "fullDescription": "Coordinación y acompañamiento integral de artistas y proyectos: logística, asistencia operativa, gestión de requerimientos y organización de espacios durante eventos, producciones y presentaciones, junto a artistas como La Mona Jiménez y Pimpinela, proyectos como ACTC y medios como Urbana Play, Vorterix y Un Poco de Ruido.",
-        "media": [
-            { "type": "video", "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1794684445/urbana_m6bxqw.mp4", "label": "Urbana Play" }
+        "slug": "ilustracion",
+        "label": "Ilustración",
+        "accentIndices": [
+            2,
+            6
         ],
-        "relatedProjects": []
+        "description": "Desarrollo de ilustraciones y proyectos artísticos.",
+        "includes": [
+            "Ilustración Digital",
+            "Character Design",
+            "Pintura al Óleo"
+        ],
+        "media": [
+            {
+                "type": "image",
+                "src": "/images/portfolio/soui-uno/bratzpng.png",
+                "width": 1500,
+                "height": 2000,
+                "transparent": true,
+                "label": "Soui Uno"
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/soui-uno/afa-png.png",
+                "width": 1500,
+                "height": 2000,
+                "transparent": true,
+                "label": "Soui Uno"
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/soui-uno/terraza-png.png",
+                "width": 1334,
+                "height": 2000,
+                "transparent": true,
+                "label": "Soui Uno"
+            }
+        ]
     },
     {
-        "slug": "hospitalidad",
-        "label": "Hospitality",
-        "title": "Coordinación de hospitality y atención a artistas",
-        "accentIndices": [2, 10, 17, 23, 32, 42, 47],
-        "shortDescription": "Hospitality, camarines y asistencia integral para artistas.",
-        "fullDescription": "Coordinación de hospitality y asistencia integral: gestión de rider, ambientación, mobiliario, preparación de camarines, logística y acompañamiento operativo durante el evento, para artistas como Myke Towers (Tecnópolis, 2026) y Ricardo Arjona.",
-        "media": [
-            { "type": "image", "src": "/images/services/hospitalidad/mike.png", "label": "Myke Towers" },
-            { "type": "image", "src": "/images/services/hospitalidad/ricardo.png", "label": "Ricardo Arjona" }
+        "slug": "diseno-visual-eventos",
+        "label": "Diseño Visual para Eventos",
+        "accentIndices": [
+            3,
+            11,
+            21
         ],
-        "relatedProjects": []
+        "description": "Desarrollo del sistema gráfico aplicado a espectáculos y eventos.",
+        "includes": [
+            "Visuales para Pantallas LED",
+            "Cartelería",
+            "Señalética",
+            "Credenciales",
+            "Backdrops",
+            "Gráfica Escénica",
+            "Adaptaciones de Formato"
+        ],
+        "media": [
+            {
+                "type": "image",
+                "src": "/images/portfolio/qlokura/img-7820.jpg",
+                "width": 1500,
+                "height": 2000,
+                "label": "Q'Lokura"
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795786859/LV/caballeros-de-la-quema/copy-e2f6bec7-40a0-426d-a2a2-13c8a6290666.mp4",
+                "width": 1080,
+                "height": 1920,
+                "label": "Caballeros de la Quema"
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/caballeros-de-la-quema/img-4801.jpg",
+                "width": 1500,
+                "height": 2000,
+                "label": "Caballeros de la Quema"
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/qlokura/img-6441.jpg",
+                "width": 1500,
+                "height": 2000,
+                "label": "Q'Lokura"
+            }
+        ]
     }
 ]

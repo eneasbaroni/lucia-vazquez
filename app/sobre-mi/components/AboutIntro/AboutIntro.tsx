@@ -24,36 +24,28 @@ export function AboutIntro() {
 
             <div className="grid grid-cols-2 gap-x-12 gap-y-6 mobile:grid-cols-1">
                 <p className="text-base font-light text-white/70">
-                    Tengo 32 años, nací en la provincia de Córdoba y
-                    actualmente vivo en CABA, Buenos Aires. Me dedico al
-                    desarrollo creativo, la comunicación visual y la gestión
-                    integral de proyectos artísticos, combinando diseño
-                    gráfico, ilustración, dirección creativa, producción
-                    audiovisual y acompañamiento de artistas en distintas
-                    etapas de sus proyectos.
+                    Soy Lucía Vázquez, artista visual y diseñadora gráfica
+                    argentina. Nací en la provincia de Córdoba y actualmente
+                    vivo en la Ciudad Autónoma de Buenos Aires, donde desarrollo
+                    proyectos de identidad visual, branding, dirección de arte y
+                    comunicación para la industria musical, el entretenimiento y
+                    proyectos culturales.
                 </p>
 
                 <p className="text-base font-light text-white/70">
-                    Mi recorrido comenzó como artista plástica,
-                    especializándome en pintura realista al óleo y
-                    participando en diversas exposiciones en galerías de
-                    arte. Siempre me motivó la expresión de lo intangible a
-                    través de la estética visual.
-                </p>
-
-                <p className="text-base font-light text-white/70">
-                    Con el tiempo, ese universo se expandió hacia nuevas
-                    áreas, integrando producción artística, estilismo,
-                    investigación visual, contenido audiovisual, comunicación
-                    y desarrollo creativo aplicado a proyectos y acompañando
-                    a artistas.
-                </p>
-
-                <p className="text-base font-light text-white/70">
-                    Disfruto crear, investigar y construir ideas que
-                    conecten identidad, estética y experiencia.
+                    Mi recorrido comenzó en las artes plásticas,
+                    especializándome en pintura al óleo realista y desarrollando
+                    una mirada enfocada en la composición, la narrativa visual y
+                    la construcción de identidad. Hoy traslado esa sensibilidad
+                    artística al diseño, creando proyectos que combinan
+                    creatividad, estrategia y una sólida propuesta visual.
                 </p>
             </div>
+
+            <p className="font-instrument-serif max-w-3xl text-[clamp(1.5rem,2.5vw,2.25rem)] leading-tight text-white mobile:text-xl">
+                Creo en el diseño como una herramienta para comunicar,
+                emocionar y construir identidad.
+            </p>
         </motion.div>
     );
 }

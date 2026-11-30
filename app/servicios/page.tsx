@@ -9,7 +9,7 @@ const services = servicesData as Service[];
 export const metadata: Metadata = {
     title: "Servicios",
     description:
-        "Diseño gráfico, dirección creativa, producción integral, edición audiovisual, coordinación y hospitality para artistas, a medida de cada proyecto.",
+        "Diseño gráfico, dirección de arte, identidad visual, contenido, ilustración y diseño visual para eventos, a medida de cada proyecto.",
 };
 
 export default function Servicios() {
@@ -29,7 +29,7 @@ export default function Servicios() {
                         s
                     </>
                 }
-                description="Diseño gráfico, dirección creativa, producción integral, edición audiovisual, coordinación y hospitality para artistas, a medida de cada proyecto."
+                description="Diseño gráfico, dirección de arte, identidad visual, contenido, ilustración y diseño visual para eventos, a medida de cada proyecto."
             />
 
             <ServicesStack services={services} />

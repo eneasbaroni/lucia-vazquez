@@ -1,8 +1,7 @@
 "use client";
 
-import { AccentedText } from "@/components";
+import { AccentedText, RollingLink } from "@/components";
 import { motion, type Variants } from "motion/react";
-import Link from "next/link";
 import { AREAS } from "../../constants";
 
 const listVariants: Variants = {
@@ -77,25 +76,12 @@ export function WhatIDo() {
                     </motion.ul>
                 </div>
 
-                <Link
+                <RollingLink
                     href="/servicios"
-                    className="font-archivo block h-[1em] self-end overflow-hidden text-base font-black tracking-normal text-white [font-stretch:70%] mobile:self-start"
+                    className="self-end text-base text-white mobile:self-start"
                 >
-                    <motion.span
-                        className="flex flex-col"
-                        whileHover={{
-                            y: "-50%",
-                            transition: { duration: 0.3, ease: "easeInOut" },
-                        }}
-                    >
-                        <span className="block h-[1em] overflow-hidden leading-none">
-                            Ver Servicios
-                        </span>
-                        <span className="block h-[1em] overflow-hidden leading-none">
-                            Ver Servicios
-                        </span>
-                    </motion.span>
-                </Link>
+                    Ver Servicios
+                </RollingLink>
             </section>
 
             {/* Pin length: extra scroll during which the section stays centered

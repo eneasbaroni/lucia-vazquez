@@ -1,3 +1,5 @@
+import { CONTACT, CV, TAGLINE } from "@/lib/site";
+
 export function Footer() {
     const year = new Date().getFullYear();
 
@@ -26,48 +28,61 @@ export function Footer() {
             <div className="grid grid-cols-4 gap-8 border-t border-black/20 pt-8 text-sm mobile:grid-cols-2 mobile:gap-x-5 mobile:gap-y-3 mobile:text-xs">
                 <div className="flex flex-col gap-1 mobile:order-1 mobile:gap-0">
                     <span className="font-medium">Basada en</span>
-                    <span className="text-black/60">
-                        CABA, Buenos Aires, Argentina
-                    </span>
+                    <span className="text-black/60">{CONTACT.location}</span>
                 </div>
 
                 <div className="flex flex-col gap-1 mobile:order-3 mobile:col-span-2 mobile:gap-0">
                     <span className="font-medium">Correo</span>
                     <a
-                        href="mailto:luciavazquez.art@gmail.com"
+                        href={`mailto:${CONTACT.email}`}
                         className="text-black/60 hover:text-black break-words"
                     >
-                        luciavazquez.art@gmail.com
+                        {CONTACT.email}
                     </a>
                     <span className="mt-2 font-medium mobile:mt-1">
                         Whatsapp
                     </span>
                     <a
-                        href="https://wa.me/5493513068019"
+                        href={CONTACT.whatsappHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="text-black/60 hover:text-black"
                     >
-                        +54 9 3513068019
+                        {CONTACT.whatsappLabel}
                     </a>
                 </div>
 
                 <div className="flex flex-col gap-1 mobile:order-2 mobile:gap-0">
                     <span className="font-medium">Instagram</span>
                     <a
-                        href="https://instagram.com/luxciart"
+                        href={CONTACT.instagramHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="text-black/60 hover:text-black"
                     >
-                        @luxciart
+                        {CONTACT.instagramLabel}
+                    </a>
+                    <span className="mt-2 font-medium mobile:mt-1">CV</span>
+                    <a
+                        href={CV.href}
+                        download={CV.fileName}
+                        className="text-black/60 hover:text-black"
+                    >
+                        Descargar CV
                     </a>
                 </div>
 
-                <div className="flex flex-col items-center gap-6 justify-self-end mobile:order-4 mobile:col-span-2 mobile:mt-3 mobile:gap-3 mobile:justify-self-stretch mobile:border-t mobile:border-black/20 mobile:pt-6">
+                <div className="flex flex-col items-center gap-6 justify-self-end text-center mobile:order-4 mobile:col-span-2 mobile:mt-3 mobile:gap-3 mobile:justify-self-stretch mobile:border-t mobile:border-black/20 mobile:pt-6">
                     <span
                         role="img"
                         aria-label="Logotipo Lucía Vázquez"
                         className="block h-16 w-[52px] bg-black mobile:h-12 mobile:w-[39px] mask-[url(/images/logotipo.svg)] mask-contain mask-center mask-no-repeat"
                     />
-                    <span className="text-black/60">
-                        © {year} Lucía Vázquez
+                    <span className="flex flex-col gap-1 text-black/60">
+                        <span>© {year} Lucía Vázquez</span>
+                        <span className="text-xs mobile:text-[0.65rem]">
+                            {TAGLINE}
+                        </span>
                     </span>
                 </div>
             </div>

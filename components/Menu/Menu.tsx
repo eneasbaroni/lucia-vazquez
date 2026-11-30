@@ -98,6 +98,7 @@ export function Menu() {
                                     label={link.label}
                                     index={index}
                                     accentIndices={link.accentIndices}
+                                    download={link.download}
                                     onClick={() => setIsOpen(false)}
                                 />
                             ))}

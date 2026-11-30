@@ -2,7 +2,9 @@
 
 import { GrainOverlay } from "@/components/GrainOverlay/GrainOverlay";
 import { LINKS, CURTAIN_EASE } from "@/components/Menu/constants";
+import portfolio from "@/data/portfolio.json";
 import { pageTransitionState } from "@/lib/pageTransitionState";
+import type { PortfolioItem } from "@/lib/types";
 import { AnimatePresence, motion } from "motion/react";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -11,6 +13,12 @@ const HOLD_MS = 1000;
 const CURTAIN_DURATION = 0.7;
 
 function getPageName(pathname: string) {
+    // Artist detail pages show the artist, not just "Portfolio".
+    const project = (portfolio as PortfolioItem[]).find(
+        (item) => pathname === `/portfolio/${item.slug}`,
+    );
+    if (project) return project.client;
+
     const match = LINKS.find((link) =>
         link.href === "/" ? pathname === "/" : pathname.startsWith(link.href),
     );

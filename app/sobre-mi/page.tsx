@@ -5,7 +5,7 @@ import { AboutMe } from "./components";
 export const metadata: Metadata = {
     title: "Sobre mí",
     description:
-        "Dirección creativa, comunicación visual y gestión integral de proyectos artísticos, con una trayectoria que comenzó en la pintura realista al óleo.",
+        "Artista visual y diseñadora gráfica: identidad visual, branding, dirección de arte y comunicación, con una mirada que nace en la pintura al óleo realista.",
 };
 
 export default function SobreMi() {
@@ -26,7 +26,7 @@ export default function SobreMi() {
                         </span>
                     </>
                 }
-                description="Dirección creativa, comunicación visual y gestión integral de proyectos artísticos, con una trayectoria que comenzó en la pintura realista al óleo."
+                description="Artista visual y diseñadora gráfica: identidad visual, branding, dirección de arte y comunicación, con una mirada que nace en la pintura al óleo realista."
             />
 
             <AboutMe />

@@ -5,11 +5,18 @@ import type { ReactNode } from "react";
 type PageHeroProps = {
     /** Background photo. Without it the hero is plain black. */
     image?: string;
+    /** Keep the top of the photo in frame (faces near the top edge). */
+    anchorTop?: boolean;
     title: ReactNode;
     description: string;
 };
 
-export function PageHero({ image, title, description }: PageHeroProps) {
+export function PageHero({
+    image,
+    anchorTop = false,
+    title,
+    description,
+}: PageHeroProps) {
     return (
         <section className="relative h-dvh w-full overflow-hidden bg-black text-white">
             {image ? (
@@ -20,7 +27,9 @@ export function PageHero({ image, title, description }: PageHeroProps) {
                         fill
                         priority
                         sizes="100vw"
-                        className="absolute inset-0 object-cover"
+                        className={`absolute inset-0 object-cover ${
+                            anchorTop ? "object-top" : ""
+                        }`}
                     />
 
                     <GrainOverlay mobileTileSize={180} mobileOpacity={0.1} />
