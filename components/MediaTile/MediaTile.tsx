@@ -19,6 +19,13 @@ type MediaTileProps = {
      * are filled with a blurred, darkened copy of the same piece.
      */
     contain?: boolean;
+    /**
+     * Start buffering the video before it is shown ("auto"), e.g. the
+     * next slide of a rotator. Default: nothing loads until on screen.
+     */
+    preload?: "none" | "auto";
+    /** Called when the video actually starts playing. */
+    onPlaying?: () => void;
 };
 
 /**
@@ -33,6 +40,8 @@ export function MediaTile({
     downscale = true,
     paused = false,
     contain = false,
+    preload = "none",
+    onPlaying,
 }: MediaTileProps) {
     const fit = contain ? "object-contain" : "object-cover";
 
@@ -43,6 +52,8 @@ export function MediaTile({
                 poster={posterUrl(item.src)}
                 paused={paused}
                 fit={fit}
+                preload={preload}
+                onPlaying={onPlaying}
             />
         ) : (
             <Image
@@ -106,9 +117,18 @@ type LazyVideoProps = {
     poster?: string;
     paused: boolean;
     fit: "object-cover" | "object-contain";
+    preload: "none" | "auto";
+    onPlaying?: () => void;
 };
 
-function LazyVideo({ src, poster, paused, fit }: LazyVideoProps) {
+function LazyVideo({
+    src,
+    poster,
+    paused,
+    fit,
+    preload,
+    onPlaying,
+}: LazyVideoProps) {
     const ref = useRef<HTMLVideoElement>(null);
     const isInView = useInView(ref, { amount: 0.1 });
     const shouldPlay = isInView && !paused;
@@ -132,7 +152,8 @@ function LazyVideo({ src, poster, paused, fit }: LazyVideoProps) {
             muted
             loop
             playsInline
-            preload="none"
+            preload={preload}
+            onPlaying={onPlaying}
             className={`absolute inset-0 h-full w-full ${fit}`}
         />
     );

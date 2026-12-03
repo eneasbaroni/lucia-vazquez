@@ -2,6 +2,7 @@
 
 import { AccentedText, MediaRotator, RollingLink } from "@/components";
 import type { Service } from "@/lib/types";
+import { useIsMobile } from "@/lib/useIsMobile";
 import { useStackCardVisible } from "@/lib/useStackCardVisible";
 import { motion, useTransform, type MotionValue } from "motion/react";
 
@@ -42,6 +43,9 @@ export function ServiceCard({
         [1, MIN_SCALE],
     );
     const imageScale = useTransform(windowScale, (value) => 1 / value);
+    // The phone frame is small: the 720px video is plenty and loads
+    // much faster on mobile data.
+    const isMobile = useIsMobile();
     const isVisible = useStackCardVisible(scrollYProgress, {
         index,
         total,
@@ -127,7 +131,7 @@ export function ServiceCard({
                                 media={service.media}
                                 alt={service.label}
                                 sizes="(max-width: 767px) 100vw, 42vw"
-                                downscale={false}
+                                downscale={isMobile}
                                 showLabels
                                 paused={!isVisible}
                                 contain

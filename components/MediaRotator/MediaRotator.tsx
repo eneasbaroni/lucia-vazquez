@@ -2,7 +2,7 @@
 
 import type { MediaItem } from "@/lib/types";
 import { AnimatePresence, motion, useInView } from "motion/react";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { MediaTile } from "../MediaTile/MediaTile";
 
 type MediaRotatorProps = {
@@ -21,6 +21,9 @@ type MediaRotatorProps = {
 
 const SLIDE_S = 4.5;
 const FADE_S = 0.8;
+// If a video hasn't started by then (slow network, autoplay blocked by
+// battery saving…), rotate anyway instead of getting stuck on it.
+const VIDEO_START_TIMEOUT_MS = 5000;
 
 /** Crossfades through `media`, with story-style progress bars on top. */
 export function MediaRotator({
@@ -35,12 +38,29 @@ export function MediaRotator({
     const containerRef = useRef<HTMLDivElement>(null);
     const isInView = useInView(containerRef, { amount: 0.3 });
     const [activeIndex, setActiveIndex] = useState(0);
+    // Index of the slide whose video has started (or that needs no wait).
+    const [readyIndex, setReadyIndex] = useState<number | null>(null);
 
     const current = media[activeIndex];
+    const nextIndex = (activeIndex + 1) % media.length;
     const canRotate = media.length > 1;
     // Only run while on screen — stacked cards stay mounted, and
     // off-screen ones shouldn't keep swapping (and loading) media.
-    const isRunning = canRotate && isInView && !paused;
+    const isActive = isInView && !paused;
+    // The slide's clock starts when its video is actually playing, not
+    // when it is first shown — otherwise a slow-loading video gets
+    // swapped out before it ever moves.
+    const isReady = current.type === "image" || readyIndex === activeIndex;
+    const isRunning = canRotate && isActive && isReady;
+
+    useEffect(() => {
+        if (current.type !== "video" || !isActive || isReady) return;
+        const timeout = setTimeout(
+            () => setReadyIndex(activeIndex),
+            VIDEO_START_TIMEOUT_MS,
+        );
+        return () => clearTimeout(timeout);
+    }, [activeIndex, current.type, isActive, isReady]);
 
     function goToNext() {
         setActiveIndex((prev) => (prev + 1) % media.length);
@@ -48,25 +68,41 @@ export function MediaRotator({
 
     return (
         <div ref={containerRef} className="absolute inset-0">
-            <AnimatePresence initial={false}>
-                <motion.div
-                    key={current.src}
-                    className="absolute inset-0"
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    exit={{ opacity: 0 }}
-                    transition={{ duration: FADE_S, ease: "easeInOut" }}
-                >
-                    <MediaTile
-                        item={current}
-                        alt={current.label ? `${alt} — ${current.label}` : alt}
-                        sizes={sizes}
-                        downscale={downscale}
-                        paused={paused}
-                        contain={contain}
-                    />
-                </motion.div>
-            </AnimatePresence>
+            {/* Every piece stays mounted and only fades in and out: a video
+                is downloaded once and keeps its buffer, and the next one
+                preloads while the current one is on screen. */}
+            {media.map((item, index) => {
+                const isCurrent = index === activeIndex;
+                return (
+                    <motion.div
+                        key={item.src}
+                        className="absolute inset-0"
+                        initial={false}
+                        animate={{ opacity: isCurrent ? 1 : 0 }}
+                        transition={{ duration: FADE_S, ease: "easeInOut" }}
+                        aria-hidden={!isCurrent}
+                    >
+                        <MediaTile
+                            item={item}
+                            alt={item.label ? `${alt} — ${item.label}` : alt}
+                            sizes={sizes}
+                            downscale={downscale}
+                            paused={paused || !isCurrent}
+                            contain={contain}
+                            preload={
+                                isActive && (isCurrent || index === nextIndex)
+                                    ? "auto"
+                                    : "none"
+                            }
+                            onPlaying={
+                                isCurrent
+                                    ? () => setReadyIndex(index)
+                                    : undefined
+                            }
+                        />
+                    </motion.div>
+                );
+            })}
 
             {canRotate && (
                 <div className="pointer-events-none absolute inset-x-4 top-4 flex gap-1.5 mobile:inset-x-2 mobile:top-2 mobile:gap-1">
