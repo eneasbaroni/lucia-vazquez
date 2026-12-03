@@ -15,6 +15,8 @@ type MediaRotatorProps = {
     downscale?: boolean;
     /** Stops rotating and pauses videos (e.g. card covered by the next one). */
     paused?: boolean;
+    /** Show each piece whole (no crop), over a blurred copy of itself. */
+    contain?: boolean;
 };
 
 const SLIDE_S = 4.5;
@@ -28,6 +30,7 @@ export function MediaRotator({
     showLabels = false,
     downscale = true,
     paused = false,
+    contain = false,
 }: MediaRotatorProps) {
     const containerRef = useRef<HTMLDivElement>(null);
     const isInView = useInView(containerRef, { amount: 0.3 });
@@ -60,6 +63,7 @@ export function MediaRotator({
                         sizes={sizes}
                         downscale={downscale}
                         paused={paused}
+                        contain={contain}
                     />
                 </motion.div>
             </AnimatePresence>

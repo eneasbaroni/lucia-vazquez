@@ -20,38 +20,45 @@
         "media": [
             {
                 "type": "image",
-                "src": "/images/portfolio/seru-giran/editable-nva-fecha-recuperado-ai36985-05.jpg",
-                "width": 1600,
-                "height": 2000,
-                "label": "Serú Girán"
-            },
-            {
-                "type": "video",
-                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787326/LV/palito-ortega/palito-1080x1920.mp4",
-                "width": 1080,
-                "height": 1920,
-                "label": "Palito Ortega"
+                "src": "/images/services/diseno-grafico/1.jpg",
+                "width": 1500,
+                "height": 2000
             },
             {
                 "type": "image",
-                "src": "/images/portfolio/alejandro-lerner/img-5164.jpg",
-                "width": 1080,
-                "height": 1350,
-                "label": "Alejandro Lerner"
+                "src": "/images/services/diseno-grafico/1a.jpg",
+                "width": 1467,
+                "height": 2000
             },
             {
                 "type": "image",
-                "src": "/images/portfolio/los-herrera/diseno-sin-titulo.jpg",
+                "src": "/images/services/diseno-grafico/2a.jpg",
                 "width": 1125,
-                "height": 2000,
-                "label": "Los Herrera"
+                "height": 2000
             },
             {
                 "type": "image",
-                "src": "/images/portfolio/david-lebon/artboard-3-copy-54-copia.jpg",
-                "width": 1081,
-                "height": 1921,
-                "label": "David Lebón"
+                "src": "/images/services/diseno-grafico/3.jpg",
+                "width": 1080,
+                "height": 1350
+            },
+            {
+                "type": "image",
+                "src": "/images/services/diseno-grafico/4.jpg",
+                "width": 1080,
+                "height": 1350
+            },
+            {
+                "type": "image",
+                "src": "/images/services/diseno-grafico/5.jpg",
+                "width": 1125,
+                "height": 2000
+            },
+            {
+                "type": "image",
+                "src": "/images/services/diseno-grafico/6.jpg",
+                "width": 1125,
+                "height": 2000
             }
         ]
     },
@@ -72,32 +79,46 @@
         ],
         "media": [
             {
-                "type": "image",
-                "src": "/images/portfolio/g-sony/img-9582.jpg",
-                "width": 1500,
-                "height": 2000,
-                "label": "G-Sony"
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265254/LV/servicios/direccion-de-arte/1.mp4",
+                "width": 1080,
+                "height": 1920
             },
             {
                 "type": "video",
-                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787035/LV/g-sony/img-9639.mp4",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265256/LV/servicios/direccion-de-arte/2.mp4",
                 "width": 1080,
-                "height": 1920,
-                "label": "G-Sony"
+                "height": 1920
             },
             {
-                "type": "image",
-                "src": "/images/portfolio/soui-uno/img-4147.jpg",
-                "width": 1500,
-                "height": 2000,
-                "label": "Soui Uno"
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265261/LV/servicios/direccion-de-arte/3.mp4",
+                "width": 1080,
+                "height": 1920
             },
             {
-                "type": "image",
-                "src": "/images/portfolio/g-sony/img-9480.jpg",
-                "width": 1500,
-                "height": 2000,
-                "label": "G-Sony"
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265268/LV/servicios/direccion-de-arte/4.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265272/LV/servicios/direccion-de-arte/5.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265278/LV/servicios/direccion-de-arte/6.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265282/LV/servicios/direccion-de-arte/7.mp4",
+                "width": 1080,
+                "height": 1920
             }
         ]
     },
@@ -119,24 +140,34 @@
         "media": [
             {
                 "type": "image",
-                "src": "/images/portfolio/qlokura/img-7376.jpg",
-                "width": 1500,
-                "height": 2000,
-                "label": "Q'Lokura"
+                "src": "/images/services/identidad-visual/1-naomi-acardi-x-inter-milan.jpg",
+                "width": 1176,
+                "height": 1524
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265311/LV/servicios/identidad-visual/2.mp4",
+                "width": 1080,
+                "height": 1920
             },
             {
                 "type": "image",
-                "src": "/images/portfolio/caballeros-de-la-quema/img-7044.jpg",
+                "src": "/images/services/identidad-visual/3.jpg",
                 "width": 1500,
-                "height": 2000,
-                "label": "Caballeros de la Quema"
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265313/LV/servicios/identidad-visual/4.mp4",
+                "width": 1080,
+                "height": 1920
             },
             {
                 "type": "image",
-                "src": "/images/portfolio/soui-uno/1000123853.jpg",
-                "width": 1200,
-                "height": 1600,
-                "label": "Soui Uno"
+                "src": "/images/services/identidad-visual/5.png",
+                "width": 1600,
+                "height": 2000,
+                "transparent": true
             }
         ]
     },
@@ -159,24 +190,27 @@
         "media": [
             {
                 "type": "video",
-                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795786738/LV/actc/capsula-1-actc-sabado-23.mp4",
-                "width": 1080,
-                "height": 1920,
-                "label": "ACTC"
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265290/LV/servicios/diseno-de-contenido/1.mp4",
+                "width": 1920,
+                "height": 1080
             },
             {
                 "type": "video",
-                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795786903/LV/david-lebon/saludos-gira/lebon-gira-1080x1350.mp4",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265294/LV/servicios/diseno-de-contenido/2.mp4",
                 "width": 1080,
-                "height": 1920,
-                "label": "David Lebón"
+                "height": 1920
             },
             {
                 "type": "video",
-                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795787179/LV/los-herrera/martes-8-7.mp4",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265296/LV/servicios/diseno-de-contenido/3.mp4",
                 "width": 1080,
-                "height": 1920,
-                "label": "Los Herrera"
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265299/LV/servicios/diseno-de-contenido/4.mp4",
+                "width": 1080,
+                "height": 1920
             }
         ]
     },
@@ -240,32 +274,77 @@
         ],
         "media": [
             {
-                "type": "image",
-                "src": "/images/portfolio/qlokura/img-7820.jpg",
-                "width": 1500,
-                "height": 2000,
-                "label": "Q'Lokura"
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265301/LV/servicios/diseno-visual-eventos/1a.mp4",
+                "width": 1080,
+                "height": 1920
             },
             {
                 "type": "video",
-                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1795786859/LV/caballeros-de-la-quema/copy-e2f6bec7-40a0-426d-a2a2-13c8a6290666.mp4",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265304/LV/servicios/diseno-visual-eventos/2.mp4",
                 "width": 1080,
-                "height": 1920,
-                "label": "Caballeros de la Quema"
+                "height": 1920
             },
             {
-                "type": "image",
-                "src": "/images/portfolio/caballeros-de-la-quema/img-4801.jpg",
-                "width": 1500,
-                "height": 2000,
-                "label": "Caballeros de la Quema"
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265308/LV/servicios/diseno-visual-eventos/3a.mp4",
+                "width": 1920,
+                "height": 1080
             },
             {
-                "type": "image",
-                "src": "/images/portfolio/qlokura/img-6441.jpg",
-                "width": 1500,
-                "height": 2000,
-                "label": "Q'Lokura"
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265310/LV/servicios/diseno-visual-eventos/4.mp4",
+                "width": 1080,
+                "height": 1920
+            }
+        ]
+    },
+    {
+        "slug": "hospitality",
+        "label": "Hospitality",
+        "accentIndices": [
+            1,
+            6
+        ],
+        "description": "Relaciones con artistas, coordinación de hospitality y producción de contenidos: acompañamiento integral del artista antes, durante y después de cada show.",
+        "includes": [
+            "Relaciones con Artistas",
+            "Artist Support",
+            "Coordinación de Hospitality",
+            "Preparación de Camarines",
+            "Asistencia Operativa",
+            "Producción de Contenidos"
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265315/LV/servicios/hospitality/01.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265317/LV/servicios/hospitality/02.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265318/LV/servicios/hospitality/03.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265320/LV/servicios/hospitality/04.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265322/LV/servicios/hospitality/05.mp4",
+                "width": 1080,
+                "height": 1920
             }
         ]
     }

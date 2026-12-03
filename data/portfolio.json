@@ -743,5 +743,121 @@
                 "height": 1920
             }
         ]
+    },
+    {
+        "slug": "la-mona-jimenez",
+        "client": "La Mona Jiménez",
+        "featured": false,
+        "tagline": "Artist Support · Contenido Digital · Coordinación",
+        "description": "Acompañé a La Mona Jiménez en acciones de prensa y presentaciones, colaborando en la coordinación general, el acompañamiento al artista y la generación de contenido para redes sociales.",
+        "areas": [
+            "Artist Support",
+            "Asistencia de Coordinación",
+            "Producción de Contenido",
+            "Contenido para Redes Sociales"
+        ],
+        "categories": [
+            "hospitality",
+            "diseno-de-contenido"
+        ],
+        "media": [
+            {
+                "type": "image",
+                "src": "/images/portfolio/la-mona-jimenez/6063bee9-f98e-4261-b06f-ac76e07e61cf.jpg",
+                "width": 1200,
+                "height": 1600
+            }
+        ]
+    },
+    {
+        "slug": "un-poco-de-ruido",
+        "client": "Un Poco de Ruido",
+        "featured": false,
+        "tagline": "Contenido Digital · Streaming · Artist Support",
+        "description": "Participé en la producción de contenido para los streamings de Un Poco de Ruido, realizando la cobertura audiovisual, generación de contenido para redes sociales y asistencia general durante las participaciones de La Mona Jiménez y La Monada.",
+        "areas": [
+            "Producción de Contenido",
+            "Cobertura de Streaming",
+            "Contenido para Redes Sociales",
+            "Asistencia General"
+        ],
+        "categories": [
+            "diseno-de-contenido",
+            "hospitality"
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265208/LV/un-poco-de-ruido/img-7432.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/un-poco-de-ruido/img-7536.jpg",
+                "width": 1125,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265213/LV/un-poco-de-ruido/img-7603.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/un-poco-de-ruido/img-7539.jpg",
+                "width": 1125,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265221/LV/un-poco-de-ruido/img-8792.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/un-poco-de-ruido/img-7599.jpg",
+                "width": 2000,
+                "height": 1125
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265224/LV/un-poco-de-ruido/img-8797.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/un-poco-de-ruido/img-7601.jpg",
+                "width": 2000,
+                "height": 1125
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265236/LV/un-poco-de-ruido/img-8808.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "image",
+                "src": "/images/portfolio/un-poco-de-ruido/img-8789.jpg",
+                "width": 1500,
+                "height": 2000
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265242/LV/un-poco-de-ruido/img-8813.mp4",
+                "width": 1080,
+                "height": 1920
+            },
+            {
+                "type": "video",
+                "src": "https://res.cloudinary.com/dbhvff8gt/video/upload/q_auto/v1796265251/LV/un-poco-de-ruido/img-8814.mp4",
+                "width": 1080,
+                "height": 1920
+            }
+        ]
     }
 ]

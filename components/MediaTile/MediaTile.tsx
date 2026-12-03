@@ -14,6 +14,11 @@ type MediaTileProps = {
     downscale?: boolean;
     /** Keep the video stopped even if on screen (e.g. covered by a card). */
     paused?: boolean;
+    /**
+     * Show the whole piece instead of cropping it to the frame. The gaps
+     * are filled with a blurred, darkened copy of the same piece.
+     */
+    contain?: boolean;
 };
 
 /**
@@ -27,35 +32,83 @@ export function MediaTile({
     sizes,
     downscale = true,
     paused = false,
+    contain = false,
 }: MediaTileProps) {
-    if (item.type === "video") {
-        return (
+    const fit = contain ? "object-contain" : "object-cover";
+
+    const media =
+        item.type === "video" ? (
             <LazyVideo
                 src={videoUrl(item.src, downscale ? tileWidth(item) : undefined)}
                 poster={posterUrl(item.src)}
                 paused={paused}
+                fit={fit}
+            />
+        ) : (
+            <Image
+                src={item.src}
+                alt={alt}
+                fill
+                sizes={sizes}
+                className={
+                    item.transparent
+                        ? "bg-white object-contain p-[6%]"
+                        : fit
+                }
             />
         );
-    }
+
+    if (!contain || item.transparent) return media;
 
     return (
-        <Image
-            src={item.src}
-            alt={alt}
-            fill
-            sizes={sizes}
-            className={
-                item.transparent
-                    ? "bg-white object-contain p-[6%]"
-                    : "object-cover"
-            }
-        />
+        <>
+            <Backdrop item={item} />
+            {media}
+        </>
     );
 }
 
-type LazyVideoProps = { src: string; poster?: string; paused: boolean };
+/**
+ * Blurred, darkened copy behind a contained piece. A still image even
+ * for videos (their first frame, tiny): blurring a second playing video
+ * would double the decoding work for something nobody looks at.
+ */
+function Backdrop({ item }: { item: MediaItem }) {
+    const src = item.type === "video" ? posterUrl(item.src, 160) : item.src;
+    if (!src) return <div className="absolute inset-0 bg-black" />;
 
-function LazyVideo({ src, poster, paused }: LazyVideoProps) {
+    return (
+        <div aria-hidden="true" className="absolute inset-0 overflow-hidden bg-black">
+            {item.type === "video" ? (
+                // Remote Cloudinary still; next/image would need remotePatterns
+                // config for a 160px blurred background.
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                    src={src}
+                    alt=""
+                    className="h-full w-full scale-125 object-cover opacity-60 blur-2xl"
+                />
+            ) : (
+                <Image
+                    src={src}
+                    alt=""
+                    fill
+                    sizes="10vw"
+                    className="scale-125 object-cover opacity-60 blur-2xl"
+                />
+            )}
+        </div>
+    );
+}
+
+type LazyVideoProps = {
+    src: string;
+    poster?: string;
+    paused: boolean;
+    fit: "object-cover" | "object-contain";
+};
+
+function LazyVideo({ src, poster, paused, fit }: LazyVideoProps) {
     const ref = useRef<HTMLVideoElement>(null);
     const isInView = useInView(ref, { amount: 0.1 });
     const shouldPlay = isInView && !paused;
@@ -80,7 +133,7 @@ function LazyVideo({ src, poster, paused }: LazyVideoProps) {
             loop
             playsInline
             preload="none"
-            className="absolute inset-0 h-full w-full object-cover"
+            className={`absolute inset-0 h-full w-full ${fit}`}
         />
     );
 }

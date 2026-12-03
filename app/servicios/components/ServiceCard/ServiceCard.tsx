@@ -130,6 +130,7 @@ export function ServiceCard({
                                 downscale={false}
                                 showLabels
                                 paused={!isVisible}
+                                contain
                             />
                         </motion.div>
                     </motion.div>

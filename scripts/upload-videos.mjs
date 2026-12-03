@@ -45,6 +45,21 @@ const ARTIST_FOLDERS = {
     Seri: "seru-giran",
     Souiuno: "soui-uno",
     "TIEMPOS DE TERNURA": "tiempos-de-ternura",
+    "La mona jimenez un poco de ruido": "la-mona-jimenez",
+    "UN POCO DE RUIDO": "un-poco-de-ruido",
+    servicios: "servicios",
+};
+
+// Subfolders with long or loose names → short Cloudinary folder
+// (for servicios, the service slug in data/services.json).
+const SUBFOLDERS = {
+    "DIREC DE ART": "direccion-de-arte",
+    "DISEÑO DE CONT": "diseno-de-contenido",
+    "DISEÑO GRAFICO": "diseno-grafico",
+    "DISEÑO VISUAL Y PROD DE EVENTOS": "diseno-visual-eventos",
+    "Identidad visual": "identidad-visual",
+    "Relaciones con Artistas, Coordinación de Hospitality y Producción de Contenidos":
+        "hospitality",
 };
 
 const args = process.argv.slice(2);
@@ -79,7 +94,8 @@ const folderFor = (relative) => {
         .filter((part, i, all) => i === 0 || part !== all[i - 1]);
     const [artist, ...sub] = cleaned;
     const artistSlug = ARTIST_FOLDERS[artist] ?? slugify(artist);
-    return [ROOT_FOLDER, artistSlug, ...sub.map(slugify)].join("/");
+    const subSlugs = sub.map((part) => SUBFOLDERS[part.normalize("NFC")] ?? slugify(part));
+    return [ROOT_FOLDER, artistSlug, ...subSlugs].join("/");
 };
 
 const sign = (params, secret) => {
