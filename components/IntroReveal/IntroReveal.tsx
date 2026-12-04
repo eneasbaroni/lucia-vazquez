@@ -1,5 +1,6 @@
 "use client";
 
+import { stripLocale } from "@/lib/i18n";
 import { pageTransitionState } from "@/lib/pageTransitionState";
 import { usePathname } from "next/navigation";
 import { useLayoutEffect, useRef } from "react";
@@ -24,7 +25,8 @@ function setMaskSize(node: HTMLDivElement, prefix: string, value: string) {
 
 export function IntroReveal() {
     const pathname = usePathname();
-    const isHome = pathname === "/";
+    // Home in any language: "/" or "/en".
+    const isHome = stripLocale(pathname) === "/";
     // On a fresh document load (not a menu-driven client navigation),
     // useLayoutEffect still can't run until *after* the browser paints
     // the server-rendered HTML — so if the overlay's initial style

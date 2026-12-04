@@ -1,22 +1,16 @@
-import { CV } from "@/lib/site";
+import type { Dictionary } from "@/lib/i18n";
 
-export const LINKS: {
-    label: string;
-    href: string;
-    accentIndices: number[];
-    /** File name to save as: makes it a download link. */
-    download?: string;
-}[] = [
-    { label: "Inicio", href: "/", accentIndices: [2, 5] },
-    { label: "Portfolio", href: "/portfolio", accentIndices: [1, 4] },
-    { label: "Servicios", href: "/servicios", accentIndices: [1, 7] },
-    { label: "Sobre mí", href: "/sobre-mi", accentIndices: [1, 7] },
-    {
-        label: "Descargar CV",
-        href: CV.href,
-        accentIndices: [1, 6],
-        download: CV.fileName,
-    },
+type NavKey = keyof Pick<
+    Dictionary["nav"],
+    "home" | "portfolio" | "services" | "about"
+>;
+
+/** Site sections, in menu order. Labels come from the dictionary. */
+export const NAV_ITEMS: { key: NavKey; href: string }[] = [
+    { key: "home", href: "/" },
+    { key: "portfolio", href: "/portfolio" },
+    { key: "services", href: "/servicios" },
+    { key: "about", href: "/sobre-mi" },
 ];
 
 export const STRIPES: {

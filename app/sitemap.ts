@@ -1,12 +1,11 @@
 import portfolio from "@/data/portfolio.json";
+import { LOCALES, localizePath } from "@/lib/i18n";
+import { SITE_URL } from "@/lib/site";
 import type { MetadataRoute } from "next";
 
-// Update if/when a custom domain replaces this Vercel URL.
-const SITE_URL = "https://lucia-vazquez.vercel.app";
-
 export default function sitemap(): MetadataRoute.Sitemap {
-    const routes = [
-        "",
+    const paths = [
+        "/",
         "/servicios",
         "/portfolio",
         "/sobre-mi",
@@ -15,8 +14,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
             .map((project) => `/portfolio/${project.slug}`),
     ];
 
-    return routes.map((route) => ({
-        url: `${SITE_URL}${route}`,
-        lastModified: new Date(),
-    }));
+    // Every page in every language, each pointing at its translations.
+    return paths.flatMap((path) =>
+        LOCALES.map((locale) => ({
+            url: `${SITE_URL}${localizePath(path, locale)}`,
+            lastModified: new Date(),
+            alternates: {
+                languages: Object.fromEntries(
+                    LOCALES.map((item) => [
+                        item,
+                        `${SITE_URL}${localizePath(path, item)}`,
+                    ]),
+                ),
+            },
+        })),
+    );
 }

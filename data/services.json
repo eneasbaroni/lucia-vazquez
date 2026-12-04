@@ -1,22 +1,44 @@
 [
     {
         "slug": "diseno-grafico",
-        "label": "Diseño Gráfico",
-        "accentIndices": [
-            3,
-            10
-        ],
-        "description": "Desarrollo de piezas gráficas para campañas, comunicación visual, espectáculos y proyectos editoriales.",
-        "includes": [
-            "Diseño Editorial",
-            "Diseño Publicitario",
-            "Cartelería",
-            "Flyers",
-            "Merchandising",
-            "Material POP",
-            "Adaptaciones Gráficas",
-            "Diseño Digital"
-        ],
+        "text": {
+            "es": {
+                "label": "Diseño Gráfico",
+                "accentIndices": [
+                    3,
+                    10
+                ],
+                "description": "Desarrollo de piezas gráficas para campañas, comunicación visual, espectáculos y proyectos editoriales.",
+                "includes": [
+                    "Diseño Editorial",
+                    "Diseño Publicitario",
+                    "Cartelería",
+                    "Flyers",
+                    "Merchandising",
+                    "Material POP",
+                    "Adaptaciones Gráficas",
+                    "Diseño Digital"
+                ]
+            },
+            "en": {
+                "label": "Graphic Design",
+                "accentIndices": [
+                    2,
+                    12
+                ],
+                "description": "Development of graphic pieces for campaigns, visual communication, live shows and editorial projects.",
+                "includes": [
+                    "Editorial Design",
+                    "Advertising Design",
+                    "Posters",
+                    "Flyers",
+                    "Merchandising",
+                    "POP Materials",
+                    "Graphic Adaptations",
+                    "Digital Design"
+                ]
+            }
+        },
         "media": [
             {
                 "type": "image",
@@ -64,19 +86,38 @@
     },
     {
         "slug": "direccion-de-arte",
-        "label": "Dirección de Arte",
-        "accentIndices": [
-            2,
-            14
-        ],
-        "description": "Desarrollo de conceptos visuales y dirección estética para artistas, campañas y producciones audiovisuales.",
-        "includes": [
-            "Concepto Creativo",
-            "Dirección Estética",
-            "Moodboards",
-            "Styling",
-            "Supervisión Creativa"
-        ],
+        "text": {
+            "es": {
+                "label": "Dirección de Arte",
+                "accentIndices": [
+                    2,
+                    14
+                ],
+                "description": "Desarrollo de conceptos visuales y dirección estética para artistas, campañas y producciones audiovisuales.",
+                "includes": [
+                    "Concepto Creativo",
+                    "Dirección Estética",
+                    "Moodboards",
+                    "Styling",
+                    "Supervisión Creativa"
+                ]
+            },
+            "en": {
+                "label": "Art Direction",
+                "accentIndices": [
+                    1,
+                    11
+                ],
+                "description": "Development of visual concepts and aesthetic direction for artists, campaigns and audiovisual productions.",
+                "includes": [
+                    "Creative Concept",
+                    "Aesthetic Direction",
+                    "Moodboards",
+                    "Styling",
+                    "Creative Supervision"
+                ]
+            }
+        },
         "media": [
             {
                 "type": "video",
@@ -124,19 +165,38 @@
     },
     {
         "slug": "identidad-visual",
-        "label": "Identidad Visual",
-        "accentIndices": [
-            2,
-            12
-        ],
-        "description": "Creación de sistemas visuales para artistas, espectáculos y marcas.",
-        "includes": [
-            "Branding",
-            "Identidad Visual",
-            "Key Visual",
-            "Sistemas Gráficos",
-            "Adaptaciones Multiformato"
-        ],
+        "text": {
+            "es": {
+                "label": "Identidad Visual",
+                "accentIndices": [
+                    2,
+                    12
+                ],
+                "description": "Creación de sistemas visuales para artistas, espectáculos y marcas.",
+                "includes": [
+                    "Branding",
+                    "Identidad Visual",
+                    "Key Visual",
+                    "Sistemas Gráficos",
+                    "Adaptaciones Multiformato"
+                ]
+            },
+            "en": {
+                "label": "Visual Identity",
+                "accentIndices": [
+                    4,
+                    9
+                ],
+                "description": "Creation of visual systems for artists, live shows and brands.",
+                "includes": [
+                    "Branding",
+                    "Visual Identity",
+                    "Key Visual",
+                    "Graphic Systems",
+                    "Multi-format Adaptations"
+                ]
+            }
+        },
         "media": [
             {
                 "type": "image",
@@ -173,20 +233,40 @@
     },
     {
         "slug": "diseno-de-contenido",
-        "label": "Diseño de Contenido",
-        "accentIndices": [
-            5,
-            14
-        ],
-        "description": "Diseño y producción de contenido para plataformas digitales y campañas.",
-        "includes": [
-            "Redes Sociales",
-            "Reels",
-            "Stories",
-            "Motion Graphics",
-            "Edición de Video",
-            "Campañas Digitales"
-        ],
+        "text": {
+            "es": {
+                "label": "Diseño de Contenido",
+                "accentIndices": [
+                    5,
+                    14
+                ],
+                "description": "Diseño y producción de contenido para plataformas digitales y campañas.",
+                "includes": [
+                    "Redes Sociales",
+                    "Reels",
+                    "Stories",
+                    "Motion Graphics",
+                    "Edición de Video",
+                    "Campañas Digitales"
+                ]
+            },
+            "en": {
+                "label": "Content Design",
+                "accentIndices": [
+                    1,
+                    12
+                ],
+                "description": "Design and production of content for digital platforms and campaigns.",
+                "includes": [
+                    "Social Media",
+                    "Reels",
+                    "Stories",
+                    "Motion Graphics",
+                    "Video Editing",
+                    "Digital Campaigns"
+                ]
+            }
+        },
         "media": [
             {
                 "type": "video",
@@ -216,17 +296,34 @@
     },
     {
         "slug": "ilustracion",
-        "label": "Ilustración",
-        "accentIndices": [
-            2,
-            6
-        ],
-        "description": "Desarrollo de ilustraciones y proyectos artísticos.",
-        "includes": [
-            "Ilustración Digital",
-            "Character Design",
-            "Pintura al Óleo"
-        ],
+        "text": {
+            "es": {
+                "label": "Ilustración",
+                "accentIndices": [
+                    2,
+                    6
+                ],
+                "description": "Desarrollo de ilustraciones y proyectos artísticos.",
+                "includes": [
+                    "Ilustración Digital",
+                    "Character Design",
+                    "Pintura al Óleo"
+                ]
+            },
+            "en": {
+                "label": "Illustration",
+                "accentIndices": [
+                    3,
+                    7
+                ],
+                "description": "Development of illustrations and art projects.",
+                "includes": [
+                    "Digital Illustration",
+                    "Character Design",
+                    "Oil Painting"
+                ]
+            }
+        },
         "media": [
             {
                 "type": "image",
@@ -256,22 +353,44 @@
     },
     {
         "slug": "diseno-visual-eventos",
-        "label": "Diseño Visual para Eventos",
-        "accentIndices": [
-            3,
-            11,
-            21
-        ],
-        "description": "Desarrollo del sistema gráfico aplicado a espectáculos y eventos.",
-        "includes": [
-            "Visuales para Pantallas LED",
-            "Cartelería",
-            "Señalética",
-            "Credenciales",
-            "Backdrops",
-            "Gráfica Escénica",
-            "Adaptaciones de Formato"
-        ],
+        "text": {
+            "es": {
+                "label": "Diseño Visual y Producción de Eventos",
+                "accentIndices": [
+                    3,
+                    11,
+                    32
+                ],
+                "description": "Desarrollo del sistema gráfico aplicado a espectáculos y eventos.",
+                "includes": [
+                    "Visuales para Pantallas LED",
+                    "Cartelería",
+                    "Señalética",
+                    "Credenciales",
+                    "Backdrops",
+                    "Gráfica Escénica",
+                    "Adaptaciones de Formato"
+                ]
+            },
+            "en": {
+                "label": "Visual Design & Event Production",
+                "accentIndices": [
+                    4,
+                    11,
+                    24
+                ],
+                "description": "Development of the graphic system applied to live shows and events.",
+                "includes": [
+                    "LED Screen Visuals",
+                    "Posters",
+                    "Signage",
+                    "Credentials",
+                    "Backdrops",
+                    "Stage Graphics",
+                    "Format Adaptations"
+                ]
+            }
+        },
         "media": [
             {
                 "type": "video",
@@ -301,20 +420,40 @@
     },
     {
         "slug": "hospitality",
-        "label": "Hospitality",
-        "accentIndices": [
-            1,
-            6
-        ],
-        "description": "Relaciones con artistas, coordinación de hospitality y producción de contenidos: acompañamiento integral del artista antes, durante y después de cada show.",
-        "includes": [
-            "Relaciones con Artistas",
-            "Artist Support",
-            "Coordinación de Hospitality",
-            "Preparación de Camarines",
-            "Asistencia Operativa",
-            "Producción de Contenidos"
-        ],
+        "text": {
+            "es": {
+                "label": "Hospitality",
+                "accentIndices": [
+                    1,
+                    6
+                ],
+                "description": "Relaciones con artistas, coordinación de hospitality y producción de contenidos: acompañamiento integral del artista antes, durante y después de cada show.",
+                "includes": [
+                    "Relaciones con Artistas",
+                    "Artist Support",
+                    "Coordinación de Hospitality",
+                    "Preparación de Camarines",
+                    "Asistencia Operativa",
+                    "Producción de Contenidos"
+                ]
+            },
+            "en": {
+                "label": "Hospitality",
+                "accentIndices": [
+                    1,
+                    6
+                ],
+                "description": "Artist relations, hospitality coordination and content production: comprehensive artist support before, during and after every show.",
+                "includes": [
+                    "Artist Relations",
+                    "Artist Support",
+                    "Hospitality Coordination",
+                    "Dressing Room Setup",
+                    "Operational Support",
+                    "Content Production"
+                ]
+            }
+        },
         "media": [
             {
                 "type": "video",

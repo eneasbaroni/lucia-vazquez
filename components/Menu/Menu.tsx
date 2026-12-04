@@ -1,12 +1,14 @@
 "use client";
 
+import { useI18n } from "@/lib/i18n/I18nProvider";
+import { CV } from "@/lib/site";
 import { useIsMobile } from "@/lib/useIsMobile";
 import { AnimatePresence, motion } from "motion/react";
 import { useState } from "react";
 import {
     CURTAIN_DURATION,
     CURTAIN_EASE,
-    LINKS,
+    NAV_ITEMS,
     STRIPES,
     STRIPES_DELAY,
 } from "./constants";
@@ -16,6 +18,24 @@ export function Menu() {
     const [isOpen, setIsOpen] = useState(false);
     const isMobile = useIsMobile();
     const iconOffset = isMobile ? 3 : 3.5;
+    const { dict, href } = useI18n();
+
+    const links = [
+        ...NAV_ITEMS.map((item) => ({
+            key: item.key,
+            href: href(item.href),
+            label: dict.nav[item.key].text,
+            accentIndices: dict.nav[item.key].accent,
+            download: undefined,
+        })),
+        {
+            key: "cv",
+            href: CV.href,
+            label: dict.nav.cv.text,
+            accentIndices: dict.nav.cv.accent,
+            download: CV.fileName,
+        },
+    ];
 
     function toggleMenu() {
         setIsOpen((prev) => !prev);
@@ -26,7 +46,7 @@ export function Menu() {
             <button
                 type="button"
                 onClick={toggleMenu}
-                aria-label={isOpen ? "Cerrar menú" : "Abrir menú"}
+                aria-label={isOpen ? dict.nav.closeMenu : dict.nav.openMenu}
                 aria-expanded={isOpen}
                 className="fixed top-6 left-1/2 z-[70] h-2 w-20 -translate-x-1/2 mix-blend-difference cursor-pointer mobile:h-1.75 mobile:w-14"
             >
@@ -91,9 +111,9 @@ export function Menu() {
                         />
 
                         <nav className="flex h-dvh w-full flex-col items-center justify-center gap-4 px-10 font-stretch-90% mobile:items-start mobile:px-5">
-                            {LINKS.map((link, index) => (
+                            {links.map((link, index) => (
                                 <MenuLink
-                                    key={link.href}
+                                    key={link.key}
                                     href={link.href}
                                     label={link.label}
                                     index={index}

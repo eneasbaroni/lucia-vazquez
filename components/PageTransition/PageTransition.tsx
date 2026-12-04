@@ -1,10 +1,11 @@
 "use client";
 
 import { GrainOverlay } from "@/components/GrainOverlay/GrainOverlay";
-import { LINKS, CURTAIN_EASE } from "@/components/Menu/constants";
+import { CURTAIN_EASE, NAV_ITEMS } from "@/components/Menu/constants";
 import portfolio from "@/data/portfolio.json";
+import { stripLocale, type Dictionary } from "@/lib/i18n";
+import { useI18n } from "@/lib/i18n/I18nProvider";
 import { pageTransitionState } from "@/lib/pageTransitionState";
-import type { PortfolioItem } from "@/lib/types";
 import { AnimatePresence, motion } from "motion/react";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -12,24 +13,27 @@ import { useEffect, useState } from "react";
 const HOLD_MS = 1000;
 const CURTAIN_DURATION = 0.7;
 
-function getPageName(pathname: string) {
+function getPageName(pathname: string, dict: Dictionary) {
+    const path = stripLocale(pathname);
+
     // Artist detail pages show the artist, not just "Portfolio".
-    const project = (portfolio as PortfolioItem[]).find(
-        (item) => pathname === `/portfolio/${item.slug}`,
+    const project = portfolio.find(
+        (item) => path === `/portfolio/${item.slug}`,
     );
     if (project) return project.client;
 
-    const match = LINKS.find((link) =>
-        link.href === "/" ? pathname === "/" : pathname.startsWith(link.href),
+    const match = NAV_ITEMS.find((item) =>
+        item.href === "/" ? path === "/" : path.startsWith(item.href),
     );
 
-    return match?.label ?? "";
+    return match ? dict.nav[match.key].text : "";
 }
 
 export function PageTransition() {
     const pathname = usePathname();
+    const { dict } = useI18n();
     const [isTransitioning, setIsTransitioning] = useState(false);
-    const [pageName, setPageName] = useState(() => getPageName(pathname));
+    const [pageName, setPageName] = useState(() => getPageName(pathname, dict));
 
     // Fires as soon as an internal link is clicked, before Next.js navigates,
     // so the overlay is already in place when the menu curtain retracts.
@@ -39,20 +43,30 @@ export function PageTransition() {
             if (!anchor) return;
 
             const href = anchor.getAttribute("href");
-            if (!href || !href.startsWith("/") || anchor.target === "_blank")
+            if (
+                !href ||
+                !href.startsWith("/") ||
+                anchor.target === "_blank" ||
+                // A file download (the CV) never navigates: no curtain.
+                anchor.hasAttribute("download")
+            )
                 return;
 
             const url = new URL(href, window.location.href);
             if (url.pathname === pathname) return;
 
-            setPageName(getPageName(url.pathname));
+            // The language switcher names the language instead of the page.
+            setPageName(
+                anchor.dataset.transitionLabel ??
+                    getPageName(url.pathname, dict),
+            );
             setIsTransitioning(true);
             pageTransitionState.isActive = true;
         }
 
         document.addEventListener("click", handleClick);
         return () => document.removeEventListener("click", handleClick);
-    }, [pathname]);
+    }, [pathname, dict]);
 
     // app/template.tsx dispatches this once the new route has actually
     // mounted (a Next.js-guaranteed remount per navigation, unlike relying

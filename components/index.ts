@@ -1,8 +1,7 @@
 export { AccentedText } from "./AccentedText/AccentedText";
-export { Footer } from "./Footer/Footer";
 export { GrainOverlay } from "./GrainOverlay/GrainOverlay";
 export { IntroReveal } from "./IntroReveal/IntroReveal";
-export { Logo } from "./Logo/Logo";
+export { LanguageSwitcher } from "./LanguageSwitcher/LanguageSwitcher";
 export { MediaRotator } from "./MediaRotator/MediaRotator";
 export { MediaTile } from "./MediaTile/MediaTile";
 export { Menu } from "./Menu/Menu";

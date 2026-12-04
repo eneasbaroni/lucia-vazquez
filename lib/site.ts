@@ -1,4 +1,6 @@
-export const TAGLINE = "Diseñadora Gráfica · Directora de Arte · Artista Visual";
+export const SITE_NAME = "Lucía Vázquez";
+// Update if/when a custom domain replaces this Vercel URL.
+export const SITE_URL = "https://lucia-vazquez.vercel.app";
 
 export const CV = {
     href: "/cv-lucia-vazquez.pdf",
@@ -12,5 +14,4 @@ export const CONTACT = {
     whatsappHref: "https://wa.me/5491125431214",
     instagramLabel: "@luxciart",
     instagramHref: "https://instagram.com/luxciart",
-    location: "Ciudad Autónoma de Buenos Aires, Argentina",
 };
