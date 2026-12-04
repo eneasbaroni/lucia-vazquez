@@ -32,8 +32,17 @@ function getPageName(pathname: string, dict: Dictionary) {
 export function PageTransition() {
     const pathname = usePathname();
     const { dict } = useI18n();
-    const [isTransitioning, setIsTransitioning] = useState(false);
-    const [pageName, setPageName] = useState(() => getPageName(pathname, dict));
+    // Switching language mounts a brand-new layout, and this curtain with
+    // it, mid-transition: start up (with the same text) instead of hidden,
+    // so it still lifts with its animation instead of vanishing.
+    const [isTransitioning, setIsTransitioning] = useState(
+        () => pageTransitionState.isActive,
+    );
+    const [pageName, setPageName] = useState(() =>
+        pageTransitionState.isActive
+            ? pageTransitionState.label
+            : getPageName(pathname, dict),
+    );
 
     // Fires as soon as an internal link is clicked, before Next.js navigates,
     // so the overlay is already in place when the menu curtain retracts.
@@ -56,12 +65,13 @@ export function PageTransition() {
             if (url.pathname === pathname) return;
 
             // The language switcher names the language instead of the page.
-            setPageName(
+            const label =
                 anchor.dataset.transitionLabel ??
-                    getPageName(url.pathname, dict),
-            );
+                getPageName(url.pathname, dict);
+            setPageName(label);
             setIsTransitioning(true);
             pageTransitionState.isActive = true;
+            pageTransitionState.label = label;
         }
 
         document.addEventListener("click", handleClick);
