@@ -69,8 +69,8 @@ export async function Hero() {
                             {dict.actions.viewPortfolio}
                         </RollingLink>
                         <RollingLink
-                            href={CV.href}
-                            download={CV.fileName}
+                            href={CV[locale].href}
+                            download={CV[locale].fileName}
                             className="text-base text-white"
                         >
                             {dict.actions.downloadCv}

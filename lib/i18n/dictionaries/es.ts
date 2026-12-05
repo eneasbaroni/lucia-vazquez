@@ -101,6 +101,7 @@ export const es = {
         email: "Correo",
         whatsapp: "Whatsapp",
         instagram: "Instagram",
+        linkedin: "LinkedIn",
         cv: "CV",
         logoAlt: "Logotipo Lucía Vázquez",
     },

@@ -6,7 +6,7 @@ import { CONTACT, CV } from "@/lib/site";
 import { motion } from "motion/react";
 
 export function AboutCta() {
-    const { dict } = useI18n();
+    const { dict, locale } = useI18n();
     const t = dict.about;
 
     return (
@@ -42,8 +42,8 @@ export function AboutCta() {
                             {dict.actions.contact}
                         </RollingLink>
                         <RollingLink
-                            href={CV.href}
-                            download={CV.fileName}
+                            href={CV[locale].href}
+                            download={CV[locale].fileName}
                             className="text-base text-white"
                         >
                             {dict.actions.downloadCv}

@@ -2,7 +2,7 @@ import { getI18n } from "@/lib/i18n/server";
 import { CONTACT, CV } from "@/lib/site";
 
 export async function Footer() {
-    const { dict } = await getI18n();
+    const { locale, dict } = await getI18n();
     const t = dict.footer;
     const year = new Date().getFullYear();
 
@@ -64,10 +64,21 @@ export async function Footer() {
                     >
                         {CONTACT.instagramLabel}
                     </a>
+                    <span className="mt-2 font-medium mobile:mt-1">
+                        {t.linkedin}
+                    </span>
+                    <a
+                        href={CONTACT.linkedinHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-black/60 hover:text-black"
+                    >
+                        {CONTACT.linkedinLabel}
+                    </a>
                     <span className="mt-2 font-medium mobile:mt-1">{t.cv}</span>
                     <a
-                        href={CV.href}
-                        download={CV.fileName}
+                        href={CV[locale].href}
+                        download={CV[locale].fileName}
                         className="text-black/60 hover:text-black"
                     >
                         {dict.actions.downloadCv}

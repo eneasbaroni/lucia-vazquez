@@ -18,7 +18,7 @@ export function Menu() {
     const [isOpen, setIsOpen] = useState(false);
     const isMobile = useIsMobile();
     const iconOffset = isMobile ? 3 : 3.5;
-    const { dict, href } = useI18n();
+    const { dict, href, locale } = useI18n();
 
     const links = [
         ...NAV_ITEMS.map((item) => ({
@@ -30,10 +30,10 @@ export function Menu() {
         })),
         {
             key: "cv",
-            href: CV.href,
+            href: CV[locale].href,
             label: dict.nav.cv.text,
             accentIndices: dict.nav.cv.accent,
-            download: CV.fileName,
+            download: CV[locale].fileName,
         },
     ];
 

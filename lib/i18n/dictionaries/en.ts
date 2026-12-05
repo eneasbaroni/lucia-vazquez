@@ -100,6 +100,7 @@ export const en: Dictionary = {
         email: "Email",
         whatsapp: "WhatsApp",
         instagram: "Instagram",
+        linkedin: "LinkedIn",
         cv: "CV",
         logoAlt: "Lucía Vázquez logotype",
     },
